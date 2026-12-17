@@ -1,0 +1,1905 @@
+{
+  "source": {
+    "faculty_id": "svnu_pharmacy",
+    "name_ar": "كلية الصيدلة - جامعة جنوب الوادي الأهلية",
+    "system_type": "credit_hours"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 176,
+      "min_cgpa": 2.0,
+      "details": "دراسة واجتياز إجمالي 176 ساعة معتمدة موزعة على فصول دراسية، واجتياز فترة تدريب ميداني أولى (100 ساعة) وسنة الامتياز.",
+      "years": 5
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      }
+    ],
+    "registration": {
+      "min": 12,
+      "max": 18,
+      "summer_max": 9,
+      "under_observation_max": 12,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 95,
+        "letter": "A+",
+        "points": 4.0
+      },
+      {
+        "min_percent": 90,
+        "letter": "A",
+        "points": 3.7
+      },
+      {
+        "min_percent": 85,
+        "letter": "B+",
+        "points": 3.3
+      },
+      {
+        "min\n_percent": 80,
+        "letter": "B",
+        "points": 3.0
+      },
+      {
+        "min_percent": 75,
+        "letter": "C+",
+        "points": 2.7
+      },
+      {
+        "min_percent": 70,
+        "letter": "C",
+        "points": 2.4
+      },
+      {
+        "min_percent": 65,
+        "letter": "D+",
+        "points": 2.2
+      },
+      {
+        "min_percent": 60,
+        "letter": "D",
+        "points": 2.0
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 3.8,
+        "letter": "A+",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 3.5,
+        "letter": "A",
+        "label": "جيد جداً"
+      },
+      {
+        "min_cgpa": 3.0,
+        "letter": "B",
+        "label": "جيد"
+      },
+      {
+        "min_cgpa": 2.0,
+        "letter": "C",
+        "label": "مقبول"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "ضعيف"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D, D-",
+      "counts": "actual grade"
+    },
+    "assessment": {},
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 5,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    }
+  },
+  "courses": [
+    {
+      "code": "M101",
+      "name_en": "Human Rights and Fighting Corruption",
+      "name_ar": "قوق الإنسان ومكافحة الفساد",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "university",
+      "description": "مقرر يغطي مفاهيم حقوق الإنسان وطرق مكافحة الفساد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M102",
+      "name_en": "Physiology",
+      "name_ar": "فيسيولوجي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف الأعضاء وأجهزة الجسم المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M103",
+      "name_en": "Pathophysiology",
+      "name_ar": "باثوفيسيولوجي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة التغيرات الوظيفية المصاحبة للأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M104",
+      "name_en": "Scientific Writing and Communication skills",
+      "name_ar": "الكتابة العلمية ومهارات الاتصال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "humanities",
+      "description": "تطوير مهارات الكتابة العلمية والتواصل الفعال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M105",
+      "name_en": "Information Technology",
+      "name_ar": "تكنولوجيا المعلومات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "university",
+      "description": "أساسيات استخدام تكنولوجيا المعلومات والكمبيوتر.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M106",
+      "name_en": "English Language",
+      "name_ar": "اللغة الإنجليزية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "university",
+      "description": "تطوير مهارات اللغة الإنجليزية الأكاديمية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M107",
+      "name_en": "Psychology",
+      "name_ar": "علم النفس",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "humanities",
+      "description": "دراسة المبادئ الأساسية لعلم النفس والسلوك البشري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M108",
+      "name_en": "Mathematics",
+      "name_ar": "الرياضيات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "science",
+      "description": "مبادئ الرياضيات والتحليل الرياضي الصيدلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M109",
+      "name_en": "Marketing & Pharmacoeconomics",
+      "name_ar": "التسويق واقتصاديات الدواء",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم التسويق الدوائي واقتصاديات الرعاية الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M110",
+      "name_en": "Entrepreneurship",
+      "name_ar": "ريادة الأعمال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "humanities",
+      "description": "أساسيات تأسيس وإدارة المشروعات الريادية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M111",
+      "name_en": "Anatomy & Histology",
+      "name_ar": "التشريح والأنسجة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تشريح الجسم البشري وتركيب الأنسجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M112",
+      "name_en": "Pathology",
+      "name_ar": "باثولوجي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأمراض والتغيرات المرضية في الأنسجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PDE11",
+      "name_en": "Drug Design",
+      "name_ar": "تصميم الأدوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PD": "R"
+      },
+      "category": "specialization",
+      "description": "يغطي علاقة التركيب بالنشاط والنمذجة الجزيئية للأدوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PCE11",
+      "name_en": "Recent techniques of structure elucidation",
+      "name_ar": "التقنيات الحديثة لتوضيح التركيب",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PC": "R"
+      },
+      "category": "specialization",
+      "description": "يركز على تحديد وتوضيح التركيب الجزيئي بالطرق الطيفية الحديثة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PAE11",
+      "name_en": "Advanced Pharmaceutical Analysis – Spectroscopy",
+      "name_ar": "التحليل الصيدلي المتقدم - التحليل الطيفي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PA": "R"
+      },
+      "category": "specialization",
+      "description": "يتناول تطبيقات الطرق الآلية المتقدمة في التحليل الطيفي للمركبات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PAE12",
+      "name_en": "Analysis of Food & Cosmetics",
+      "name_ar": "تحليل الأغذية ومستحضرات التجميل",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PA": "R"
+      },
+      "category": "specialization",
+      "description": "يعرض مبادئ وطرق التحليل النوعي والكمي للأغذية ومستحضرات التجميل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PAE13",
+      "name_en": "LC/MS in Pharmaceutical Research",
+      "name_ar": "فصل الكروماتوغرافيا السائلة الكتلية في الأبحاث الصيدلية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PA": "R"
+      },
+      "category": "specialization",
+      "description": "يشرح النظرية والتطبيق العملي لتقنية الفصل الكتلي في الأبحاث.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PAE14",
+      "name_en": "Experimental Design and Research Methods in Health Care",
+      "name_ar": "تصميم التجربة وطرق البحث في الرعاية الصحية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PA": "E"
+      },
+      "category": "specialization",
+      "description": "يقدم أساسيات تصميم وتنفيذ المشاريع البحثية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PGE11",
+      "name_en": "Complementary Therapies",
+      "name_ar": "العلاجات التكميلية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "E"
+      },
+      "category": "specialization",
+      "description": "يغطي المستحضرات العشبية والمكملات الغذائية ودور الصيدلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PGE12",
+      "name_en": "Production and Manufacture of Medicinal Plants",
+      "name_ar": "إنتاج وتصنيع النباتات الطبية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "E"
+      },
+      "category": "specialization",
+      "description": "يتناول الإنتاج التجاري والتحكم في جودة النباتات الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PGE13",
+      "name_en": "Chromatography and Separation Techniques",
+      "name_ar": "الكروماتوغرافيا وتقنيات الفصل",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "E"
+      },
+      "category": "specialization",
+      "description": "يشرح طرق الفصل المختلفة وتطبيقاتها التحليلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PGE14",
+      "name_en": "Processing of medicinal plants",
+      "name_ar": "معالجة النباتات الطبية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "E"
+      },
+      "category": "specialization",
+      "description": "يغطي زراعة ومعالجة واستخلاص المواد الفعالة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PGE15",
+      "name_en": "Aromatherapy and herbal cosmetics",
+      "name_ar": "العلاج العطري ومستحضرات التجميل العشبية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "E"
+      },
+      "category": "specialization",
+      "description": "يدرس الزيوت الأساسية واستخداماتها العلاجية والتجميلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PGE16",
+      "name_en": "Biotechnology of medicinal plants",
+      "name_ar": "بيولوجيا النباتات الطبية الحيوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "E"
+      },
+      "category": "specialization",
+      "description": "يستعرض التقنيات الحيوية لإنتاج مركبات ثانوية مفيدة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PIE11",
+      "name_en": "Applied Industrial Pharmacy",
+      "name_ar": "الصيدلة الصناعية التطبيقية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PI": "E"
+      },
+      "category": "specialization",
+      "description": "يركز على ممارسات التصنيع الجيد وتأكيد الجودة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PIE12",
+      "name_en": "Good Manufacturing Practices",
+      "name_ar": "ممارسات التصنيع الجيد",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PI": "E"
+      },
+      "category": "specialization",
+      "description": "يشرح قواعد وأهداف وإجراءات التصنيع الدوائي الجيد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PIE13",
+      "name_en": "Advanced pharmaceutical technology",
+      "name_ar": "التكنولوجيا الصيدلية المتقدمة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PI": "E"
+      },
+      "category": "specialization",
+      "description": "يغطي أنظمة توصيل الدواء ذات الإطلاق المتحكم فيه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PTE11",
+      "name_en": "Cosmetic Preparations",
+      "name_ar": "المستحضرات التجميلية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "E"
+      },
+      "category": "specialization",
+      "description": "يدرس تصنيف وتقييم مستحضرات التجميل والعناية الشخصية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PTE12",
+      "name_en": "Veterinary Pharmacy",
+      "name_ar": "الصيدلة البيطرية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "E"
+      },
+      "category": "specialization",
+      "description": "يتناول المنتجات الدوائية البيطرية وإرشادات وصفها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PTE13",
+      "name_en": "Medical devices",
+      "name_ar": "الأجهزة الطبية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "E"
+      },
+      "category": "specialization",
+      "description": "يوضح أنواع وتنظيم الأجهزة الطبية ودور الصيدلي فيها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PTE14",
+      "name_en": "Drug Metabolism and Transport",
+      "name_ar": "أيض ونقل الأدوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في أيض ونقل الأدوية بالجسم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PTE15",
+      "name_en": "Protein Pharmaceuticals",
+      "name_ar": "المستحضرات الدوائية البروتينية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تطوير وتصنيع المستحضرات الدوائية البروتينية ودراسات الثبات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "POE11",
+      "name_en": "Biological Standardization",
+      "name_ar": "القياس الحيوي المعياري",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "مقدمة لمفاهيم الفحص والتحليل الحيوي لاكتشاف الأدوية وتقييمها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "POE12",
+      "name_en": "Veterinary Pharmacology",
+      "name_ar": "الفارماكولوجي البيطري",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المستحضرات البيطرية وإجراءات الوقاية من أمراض الماشية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "POE13",
+      "name_en": "Drug abuse",
+      "name_ar": "إساءة استخدام الأدوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "نظرة عامة على علم الأوبئة وعلم السموم لإساءة استخدام المواد المخدرة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PPE11",
+      "name_en": "Geriatric pharmacotherapy",
+      "name_ar": "العلاج الدوائي للمسنين",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العلاج الدوائي والاعتبارات الصحية الخاصة بالمرضى المسنين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PPE12",
+      "name_en": "Interprofessional Skills",
+      "name_ar": "المهارات المهنية المشتركة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "مقدمة للتعليم والتعاون المهني المشترك بين أعضاء الرعاية الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PME11",
+      "name_en": "Antibiotic stewardship",
+      "name_ar": "ترشيد استخدام المضادات الحيوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العوامل المؤثرة على اختيار مضادات الميكروبات ومقاومة البكتيريا.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PME12",
+      "name_en": "Infection Control",
+      "name_ar": "مكافحة العدوى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "ممارسات الوقاية ومكافحة العدوى وسلسلة انتقال الأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PME13",
+      "name_en": "Bioinformatics",
+      "name_ar": "المعلوماتية الحيوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم وممارسات المعلوماتية الحيوية وتحليل قواعد البيانات البيولوجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PB201",
+      "name_en": "Cell Biology",
+      "name_ar": "بيولوجيا الخلية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "basic",
+      "description": "دراسة تركيب ووظيفة الخلايا بدائية وحقيقية النواة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PB302",
+      "name_en": "Biochemistry I",
+      "name_ar": "كيمياء حيوية 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "basic",
+      "description": "دراسة تركيب البروتينات والأحماض الأمينية والإنزيمات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PB403",
+      "name_en": "Biochemistry II",
+      "name_ar": "كيمياء حيوية 2",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة استقلاب الجزيئات الكبرى وتنظيم سكر الدم والتمثيل الغذائي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PB704",
+      "name_en": "Clinical Biochemistry",
+      "name_ar": "كيمياء حيوية إكلينيكية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة اختبارات وظائف الأعضاء والتشخيص المخبري والتحاليل الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PB805",
+      "name_en": "Clinical Nutrition",
+      "name_ar": "تغذية إكلينيكية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المتطلبات الغذائية والرعاية التغذوية لمختلف الأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PC101",
+      "name_en": "Pharmaceutical Organic Chemistry I",
+      "name_ar": "كيمياء صيدلية عضوية 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PC": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات الكيمياء العضوية الصيدلية والألكانات والكينونات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PC202",
+      "name_en": "Pharmaceutical Organic Chemistry II",
+      "name_ar": "كيمياء صيدلية عضوية 2",
+      "credits": 3.0,
+      "prerequisites": [
+        "PC101"
+      ],
+      "programs": {
+        "PC": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة فئات المركبات العضوية المختلفة وتفاعلاتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PC303",
+      "name_en": "Pharmaceutical Organic Chemistry III",
+      "name_ar": "كيمياء صيدلية عضوية 3",
+      "credits": 3.0,
+      "prerequisites": [
+        "PC202"
+      ],
+      "programs": {
+        "PC": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الكربوهيدرات والأحماض الأمينية والتحليل الطيفي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PD601",
+      "name_en": "Medicinal Chemistry I",
+      "name_ar": "كيمياء طبية 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PD": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أدوية الجهاز العصبي والقلب ومضادات الميكروبات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PD702",
+      "name_en": "Medicinal Chemistry II",
+      "name_ar": "كيمياء طبية 2",
+      "credits": 3.0,
+      "prerequisites": [
+        "PD601"
+      ],
+      "programs": {
+        "PD": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أدوية الهرمونات ومضادات الالتهابات والاضطرابات العصبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PA101",
+      "name_en": "Pharmaceutical Analytical Chemistry I",
+      "name_ar": "كيمياء تحليلية صيدلية 1",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات الكيمياء التحليلية الكمية والكيفية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PA202",
+      "name_en": "Pharmaceutical Analytical Chemistry II",
+      "name_ar": "كيمياء تحليلية صيدلية 2",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة متقدمة لطرق المعايرة والتحليل الصيدلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PA303",
+      "name_en": "Instrumental Analysis",
+      "name_ar": "التحليل الآلي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "طرق التحليل الطيفي والكروماتوجرافي الآلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PA704",
+      "name_en": "Pharmaceutical Quality Control of Pharmaceuticals",
+      "name_ar": "رقابة جودة المستحضرات الصيدلية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PA": "R"
+      },
+      "category": "specialization",
+      "description": "معايير وطرق مراقبة الجودة للأدوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PG101",
+      "name_en": "Medicinal Plants",
+      "name_ar": "النباتات الطبية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العقاقير الخام والنباتات الطبية وأيضاتها الثانوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PG202",
+      "name_en": "Pharmacognosy I",
+      "name_ar": "العقاقير 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العقاقير النباتية مثل الأوراق والزهور والبذور واستخداماتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PG303",
+      "name_en": "Pharmacognosy II",
+      "name_ar": "العقاقير 2",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الفواكه والأعشاب والعقاقير ذات الأصل البحري والحيواني.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PG404",
+      "name_en": "Phytochemistry I",
+      "name_ar": "كيمياء النباتات الطبية 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة كيمياء الزيوت الطيارة والراتنجات والجليكوسيدات والكربوهيدرات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PG505",
+      "name_en": "Phytochemistry II",
+      "name_ar": "كيمياء العقاقير 2",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة كيمياء وحيوية القلويدات والتنانيين ومضادات الأكسدة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PG806",
+      "name_en": "Phytotherapy",
+      "name_ar": "العلاج بالأعشاب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PG": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الاستخدامات التقليدية والعلمية للأعشاب الطبية لعلاج الأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PM401",
+      "name_en": "General Microbiology and Immunology",
+      "name_ar": "ميكروبيولوجيا عامة ومناعة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أساسيات علم الأحياء الدقيقة والمناعة الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PM502",
+      "name_en": "Pharmaceutical Microbiology and Antimicrobials",
+      "name_ar": "ميكروبيولوجيا صيدلية ومضادات ميكروبية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العوامل المضادة للميكروبات وطرق التعقيم المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PM603",
+      "name_en": "Medical Microbiology",
+      "name_ar": "ميكروبيولوجيا طبية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "التعرف على العدوى الشائعة والأمراض ذات الأهمية الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PM604",
+      "name_en": "Parasitology",
+      "name_ar": "طفيليات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العدوى الطفيلية البشرية ودورات حياتها وطرق تشخيصها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PM705",
+      "name_en": "Public Health and Preventive medicine",
+      "name_ar": "الصحة العامة والطب الوقائي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "مقدمة في الصحة العامة العالمية وأساسيات علم الأوبئة والأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PM806",
+      "name_en": "Pharmaceutical Biotechnology",
+      "name_ar": "التقنية الحيوية الدوائية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "Covers biotechnology concepts, fermentation, gene therapy, and genetic engineering.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO101",
+      "name_en": "Medical Terminology",
+      "name_ar": "المصطلحات الطبية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Introduces medical and pharmaceutical terminologies, abbreviations, and idioms.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO402",
+      "name_en": "Pharmacology I",
+      "name_ar": "علم الأدوية 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Covers general pharmacological principles, pharmacokinetics, and autonomic nervous system drugs.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO503",
+      "name_en": "Pharmacology II",
+      "name_ar": "علم الأدوية 2",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Studies drugs affecting cardiovascular and gastrointestinal systems alongside NSAIDs.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO604",
+      "name_en": "Pharmacology III",
+      "name_ar": "علم الأدوية 3",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Examines central nervous system drugs, anti-infective agents, and endocrine disorders.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO705",
+      "name_en": "First Aid and Basic Life Support (BLS)",
+      "name_ar": "الإسعافات الأولية ودعم الحياة الأساسي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Teaches basic life support, injury management, and handling medical emergencies.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO806",
+      "name_en": "Drug Interactions",
+      "name_ar": "التداخلات الدوائية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Classifies and manages various drug-drug, drug-herb, and drug-food interactions.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PO907",
+      "name_en": "Basic & clinical Toxicology",
+      "name_ar": "علم السموم الأساسي والسريري",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PO": "R"
+      },
+      "category": "specialization",
+      "description": "Introduces poisoning management, toxic agents, environmental toxicology, and clinical manifestations.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP501",
+      "name_en": "Community Pharmacy Practice",
+      "name_ar": "ممارسة صيدلية المجتمع",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "Focuses on handling clinical situations and OTC medications in community pharmacies.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP602",
+      "name_en": "Hospital Pharmacy",
+      "name_ar": "صيدلية المستشفيات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "Covers the organization, structure, and operations of hospital pharmacies.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP603",
+      "name_en": "Clinical Pharmacy Practice",
+      "name_ar": "ممارسة الصيدلة الإكلينيكية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة مفاهيم الصيدلة الإكلينيكية والرعاية الصيدلية وحل المشكلات العلاجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP804",
+      "name_en": "Clinical Pharmacokinetics",
+      "name_ar": "الحركية الدوائية الإكلينيكية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات حركية الدواء وتصميم نظم الجرعات الفردية للمرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP905",
+      "name_en": "Management of critical care patients",
+      "name_ar": "إدارة مرضى الرعاية الحرجة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الفسيولوجيا المرضية والعلاج الدوائي لحالات الرعاية الحرجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP906",
+      "name_en": "Management of Respiratory diseases",
+      "name_ar": "إدارة الأمراض التنفسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "تشخيص وعلاج ومتابعة أمراض الجهاز التنفسي المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP907",
+      "name_en": "Management of oncological diseases and radio pharmacy",
+      "name_ar": "إدارة أراض الأورام والصيدلة الإشعاعية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أنواع الأورام وبروتوكولات العلاج الكيميائي والنظائر المشعة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP908",
+      "name_en": "Management of endocrine & renal diseases",
+      "name_ar": "إدارة أمراض الغدد الصماء والكلى",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "خطط الرعاية الصيدلية لاضطرابات الغدد الصماء وأمراض الكلى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP909",
+      "name_en": "Pharmacotherapy I",
+      "name_ar": "العلاج الدوائي 1",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ اقتصاديات الدواء والطب المبني على الأدلة والعلاج الدوائي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP010",
+      "name_en": "Management of dermatological, reproductive and musculoskeletal diseases",
+      "name_ar": "إدارة الأمراض الجلدية والتناسلية والعضلية الهيكلية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأمراض الجلدية الشائعة وصحة المرأة والصحة الإنجابية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP011",
+      "name_en": "Management of neuropsychiatry diseases",
+      "name_ar": "إدارة الأمراض العصبية والنفسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "العلاج الدوائي وإدارة الأمراض النفسية والعصبية المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP012",
+      "name_en": "Management of Pediatric diseases",
+      "name_ar": "إدارة أمراض الأطفال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "الاحتياجات الغذائية والأمراض الشائعة وطوارئ الأطفال حديثي الولادة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP013",
+      "name_en": "Management of Cardiovascular diseases",
+      "name_ar": "إدارة أمراض القلب والأوعية الدموية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وعلاج الأمراض الرئيسية المؤثرة على جهاز القلب والأوعية الدموية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP014",
+      "name_en": "Management of Gastrointestinal diseases",
+      "name_ar": "إدارة أمراض الجهاز الهضمي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وعلاج أمراض الكبد والجهاز الهضمي والأعراض المرتبطة بها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP015",
+      "name_en": "Drug information",
+      "name_ar": "معلومات الأدوية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات متقدمة لمراكز معلومات الأدوية والسموم وتقييم الأبحاث.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP016",
+      "name_en": "Clinical Research and Pharmacovigilance",
+      "name_ar": "البحث السريري اليقظة الدوائية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ البحث السريري ومعايير اليقظة الدوائية العالمية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PP017",
+      "name_en": "Pharmacotherapy II",
+      "name_ar": "العلاج الدوائي 2",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "specialization",
+      "description": "العلاج الدوائي لاضطرابات الطفولة والأمراض النفسية والعصبية والغدد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT101",
+      "name_en": "Pharmacy Orientation",
+      "name_ar": "مقدمة في الصيدلة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "تعريف الطالب بمهنة الصيدلة وأساسياتها والأشكال الصيدلية المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT202",
+      "name_en": "Physical Pharmacy",
+      "name_ar": "صيدلة فيزيائية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المبادئ الفيزيائية والكيميائية لتصميم وتصنيع المستحضرات الصيدلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT303",
+      "name_en": "Pharmaceutical Dosage Forms I",
+      "name_ar": "أشكال صيدلية 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الحسابات الصيدلية والأشكال الصيدلية السائلة وتصنيعها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT404",
+      "name_en": "Pharmaceutical Dosage Forms II",
+      "name_ar": "أشكال صيدلية 2",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأشكال شبه الصلبة الموضعية والاستعدادات بالحقن والعين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT405",
+      "name_en": "Pharmaceutical Legislations and Practice ethics",
+      "name_ar": "تشريعات صيدلية وأخلاقيات المهنة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة القوانين المنظمة لمهنة الصيدلة وأخلاقياتها ومسؤوليات الصيدلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT506",
+      "name_en": "Pharmaceutical Dosage Forms III",
+      "name_ar": "أشكال صيدلية 3",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة حركية تحلل الأدوية واختبارات الثبات وتاريخ الصلاحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT607",
+      "name_en": "Advanced Drug Delivery Systems",
+      "name_ar": "أنظمة توصيل الأدوية المتقدمة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أنظمة توصيل الأدوية الحديثة والمستهدفة والتكنولوجيا الحيوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT708",
+      "name_en": "Biopharmaceutics & Pharmacokinetics",
+      "name_ar": "الصيدلة الحيوية والحركية الدوائية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الخصائص الفيزيائية والكيميائية للأدوية وحركيتها في الجسم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PI801",
+      "name_en": "Pharmaceutical Technology",
+      "name_ar": "التكنولوجيا الصيدلية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PI": "R"
+      },
+      "category": "specialization",
+      "description": "مقدمة في الصيدلة الصناعية وعمليات الوحدات المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MS101",
+      "name_en": "Mathematics",
+      "name_ar": "رياضيات",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "supportive",
+      "description": "مفاهيم رياضية وتطبيقات تفاضلية تكاملية للعلوم الصيدلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UR101",
+      "name_en": "Information Technology",
+      "name_ar": "تكنولوجيا المعلومات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "university",
+      "description": "مقدمة لأنظمة الكمبيوتر وشبكات المعلومات وتطبيقاتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UR102",
+      "name_en": "Societal Issues",
+      "name_ar": "القضايا المجتمعية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "university",
+      "description": "دراسة المواثيق الدولية وقضايا حقوق الإنسان والتنمية المجتمعية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UR103",
+      "name_en": "English Language",
+      "name_ar": "اللغة الإنجليزية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "university",
+      "description": "تدريب على القراءة والكتابة وقواعد اللغة الإنجليزية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MD201",
+      "name_en": "Anatomy and Histology",
+      "name_ar": "علم التشريح والأنسجة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "Studies the structure and functions of cells, tissues, organs, and body systems.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UR204",
+      "name_en": "Psychology",
+      "name_ar": "علم النفس",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "university",
+      "description": "دراسة سلوك الأفراد والعمليات النفسية والصحة العقلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MD302",
+      "name_en": "Physiology",
+      "name_ar": "علم وظائف الأعضاء",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "Introduces body water, homeostasis, and various organ system functions.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MD303",
+      "name_en": "Pathophysiology",
+      "name_ar": "الفيزيولوجيا المرضية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "Explores cell injury, inflammation, and system disorders in health and disease.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MD404",
+      "name_en": "Pathology",
+      "name_ar": "علم الأمراض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PM": "R"
+      },
+      "category": "specialization",
+      "description": "Studies biochemical, structural, and functional changes in cells and tissues caused by diseases.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NP501",
+      "name_en": "Scientific Writing and Communication skills",
+      "name_ar": "الكتابة العلمية ومهارات الاتصال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "يهدف لتعليم مبادئ الكتابة العلمية ومهارات الاتصال الفعال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EC701",
+      "name_en": "Elective Course I",
+      "name_ar": "مقرر اختياري 1",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PI": "R"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري يتم إقراره من الكلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EC802",
+      "name_en": "Elective Course II",
+      "name_ar": "مقرر اختياري 2",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PI": "R"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري تخصصي إضافي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NP902",
+      "name_en": "Entrepreneurship",
+      "name_ar": "ريادة الأعمال",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "يوضح عملية تصميم وإطلاق وإدارة الأعمال التجارية الجديدة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NP903",
+      "name_en": "Marketing & Pharmacoeconomics",
+      "name_ar": "التسويق واقتصاديات الدواء",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PB": "R"
+      },
+      "category": "specialization",
+      "description": "يقدم مفاهيم إدارة التسويق ومبادئ اقتصاديات الرعاية الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EC903",
+      "name_en": "Elective Course III",
+      "name_ar": "مقرر اختياري 3",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "elective",
+      "description": "مقرر دراسي اختياري يختاره الطالب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EC004",
+      "name_en": "Elective Course IV",
+      "name_ar": "مقرر اختياري 4",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PP": "R"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري متقدم في البرنامج.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PC304",
+      "name_en": "Quality Control of Pharmaceuticals",
+      "name_ar": "رقابة جودة المستحضرات الصيدلية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "PC": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة معايير واختبارات رقابة جودة المستحضرات الصيدلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT901",
+      "name_en": "Drug Metabolism and Transport",
+      "name_ar": "أيض ونقل الأدوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "PT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجوانب البيوكيميائية لأيض الأدوية وعمليات النقل الدوائي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "1": [
+        "PA101",
+        "PC101",
+        "PG101",
+        "PT101",
+        "PO101",
+        "MS101",
+        "UR101",
+        "UR102",
+        "UR103",
+        "PB201",
+        "PT901",
+        "PTE15",
+        "POE11",
+        "POE12",
+        "POE13",
+        "PPE11",
+        "PPE12",
+        "PME11",
+        "PME12",
+        "PME13"
+      ],
+      "2": [
+        "PA202",
+        "PC202",
+        "PG202",
+        "PB201",
+        "MD201",
+        "PT202",
+        "UR204",
+        "PB302"
+      ],
+      "3": [
+        "PA303",
+        "PC303",
+        "PG303",
+        "PB302",
+        "PT303",
+        "MD302",
+        "MD303",
+        "PC304",
+        "PD601"
+      ],
+      "4": [
+        "PO402",
+        "PG404",
+        "PM401",
+        "MD404",
+        "PT404",
+        "PB403",
+        "PT405",
+        "PD702"
+      ],
+      "5": [
+        "PO503",
+        "PM502",
+        "PT506",
+        "PG505",
+        "PP501",
+        "NP501"
+      ],
+      "6": [
+        "PD601",
+        "PO604",
+        "PT607",
+        "PM603",
+        "PP602",
+        "PP603",
+        "PM604"
+      ],
+      "7": [
+        "PD702",
+        "PM705",
+        "PT708",
+        "PB704",
+        "PA704",
+        "PO705",
+        "EC701"
+      ],
+      "8": [
+        "PB805",
+        "PG806",
+        "PI801",
+        "PP804",
+        "PO806",
+        "PM806",
+        "EC802"
+      ],
+      "9": [
+        "PO907",
+        "PP905",
+        "PP906",
+        "PP907",
+        "PP908",
+        "NP902",
+        "NP903",
+        "PP909",
+        "EC903",
+        "PP010",
+        "PP011",
+        "PP012",
+        "PP013"
+      ],
+      "10": [
+        "PP010",
+        "PP011",
+        "PP012",
+        "PP013",
+        "PP014",
+        "PP015",
+        "PP016",
+        "PP017",
+        "EC004"
+      ]
+    },
+    "PB": {},
+    "PC": {},
+    "PD": {},
+    "PA": {},
+    "PG": {},
+    "PM": {},
+    "PO": {},
+    "PP": {},
+    "PT": {},
+    "PI": {}
+  },
+  "open_issues": []
+}

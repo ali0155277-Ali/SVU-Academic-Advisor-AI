@@ -1,0 +1,2439 @@
+{
+  "source": {
+    "faculty_id": "svnu_business",
+    "name_ar": "كلية العلوم الإدارية والمالية - جامعة جنوب الوادي الأهلية",
+    "system_type": "credit_hours"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 140,
+      "min_cgpa": 2.0,
+      "details": "اجتياز 140 ساعة معتمدة بنجاح وبحد أدنى للمعدل التراكمي 2.0 موزعة على متطلبات الكلية والجامعة والتخصص"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      },
+      {
+        "level": 2,
+        "min_passed": 34
+      },
+      {
+        "level": 3,
+        "min_passed": 68
+      },
+      {
+        "level": 4,
+        "min_passed": 102
+      }
+    ],
+    "registration": {
+      "min": 12,
+      "max": 18,
+      "summer_max": 9,
+      "under_observation_max": 12,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 95,
+        "letter": "A+",
+        "points": 4.0
+      },
+      {
+        "min_percent": 90,
+        "letter": "A",
+        "points": 3.7
+      },
+      {
+        "min_percent": 85,
+        "letter": "B+",
+        "points": 3.3
+      },
+      {
+        "min_percent": 80,
+        "letter": "B",
+        "points": 3.0
+      },
+      {
+        "min_percent": 75,
+        "letter": "C+",
+        "points": 2.7
+      },
+      {
+        "min_percent": 70,
+        "letter": "C",
+        "points": 2.4
+      },
+      {
+        "min_percent": 65,
+        "letter": "D+",
+        "points": 2.2
+      },
+      {
+        "min_percent": 60,
+        "letter": "D",
+        "points": 2.0
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 3.8,
+        "letter": "A+",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 3.4,
+        "letter": "A",
+        "label": "جيد جداً مرتفع"
+      },
+      {
+        "min_cgpa": 3.0,
+        "letter": "B+",
+        "label": "جيد جداً"
+      },
+      {
+        "min_cgpa": 2.6,
+        "letter": "B",
+        "label": "جيد مرتفع"
+      },
+      {
+        "min_cgpa": 2.4,
+        "letter": "C+",
+        "label": "جيد"
+      },
+      {
+        "min_cgpa": 2.2,
+        "letter": "C",
+        "label": "مقبول مرتفع"
+      },
+      {
+        "min_cgpa": 2.0,
+        "letter": "D",
+        "label": "مقبول"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "ضعيف"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D, D-",
+      "counts": "actual grade"
+    },
+    "assessment": {},
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 4,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    }
+  },
+  "courses": [
+    {
+      "code": "ACC101",
+      "name_en": "Accounting systems",
+      "name_ar": "نظم المحاسبة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة النظم المحاسبية المختلفة وتطبيقاتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BUS102",
+      "name_en": "Business Management",
+      "name_ar": "إدارة الأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم ومبادئ إدارة الأعمال الحديثة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FIN103",
+      "name_en": "Financial Management and Investment",
+      "name_ar": "إدارة المال والاستثمار",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات الإدارة المالية واتخاذ قرارات الاستثمار.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "LOG104",
+      "name_en": "Logistics and Supply Chain Management",
+      "name_ar": "إدارة اللوجستيات وعلاسل الإمداد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "إدارة وتخطيط سلاسل الإمداد والخدمات اللوجستية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO105",
+      "name_en": "Economics",
+      "name_ar": "الاقتصاد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ علم الاقتصاد لتحليل الأسواق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BIS106",
+      "name_en": "Business Information Systems",
+      "name_ar": "نظم معلومات أعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام نظم المعلومات في دعم بيئة الأعمال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT",
+      "name_en": "Accounting",
+      "name_ar": "مقررات المحاسبة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "مقررات أساسية في تخصص المحاسبة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN",
+      "name_en": "Management",
+      "name_ar": "مقررات الإدارة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مقررات أساسية في تخصص إدارة الأعمال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO",
+      "name_en": "Economics",
+      "name_ar": "مقررات الاقتصاد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "مقررات أساسية في تخصص الاقتصاد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT",
+      "name_en": "Quantitative Methods",
+      "name_ar": "الأساليب الكمية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مقررات في الأساليب الكمية للعلوم الإدارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "LAW",
+      "name_en": "Business Law",
+      "name_ar": "القانون التجاري",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجوانب القانونية للأعمال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT111",
+      "name_en": "Principles of Financial Accounting",
+      "name_ar": "مبادئ المحاسبة المالية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "الإطار المفاهيمي والدورة المحاسبية والقوائم المالية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN111",
+      "name_en": "Basics of Business Administration",
+      "name_ar": "أساسيات إدارة الأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "المفاهيم الأساسية للإدارة ووظائفها المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO111",
+      "name_en": "Principles of Microeconomics",
+      "name_ar": "مبادئ الاقتصاد الجزئي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "سلوك المستهلك والمنتج وتوازن السوق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT111",
+      "name_en": "Mathematics of Finance and Business",
+      "name_ar": "الرياضيات المالية والتجارية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "الرياضيات وتطبيقاتها في الأعمال والتمويل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT112",
+      "name_en": "Computer Science Foundations",
+      "name_ar": "أساسيات علوم الحاسب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "الأساسيات والمفاهيم البرمجية والتطبيقات الحاسوبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNC111",
+      "name_en": "Contemporary Issues",
+      "name_ar": "قضايا معاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R",
+        "BUSINESS_MGMT": "R",
+        "FIN_INVESTMENT": "R",
+        "LOGISTICS_MGMT": "R",
+        "ECONOMICS": "R",
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "university",
+      "description": "دراسة المشضاكل البيئية والدكانية والذكاء الاصطناعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT122",
+      "name_en": "Accounting Methods and Financial Reports",
+      "name_ar": "طرق المحاسبة والتقارير المالية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الطرق المحاسبية وإعداد الحسابات الختامية والقوائم المالية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT123",
+      "name_en": "Accounting Studies in Arabic Language",
+      "name_ar": "دراسات محاسبية باللغة العربية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الموضوعات المحاسبية المختلفة باللغة العربية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN122",
+      "name_en": "Organizational Behavior",
+      "name_ar": "السلوك التنظيمي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة السلوك البشري والعمليات داخل المنظمات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO122",
+      "name_en": "Principles of Macroeconomics",
+      "name_ar": "مبادئ الاقتصاد الكلي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R",
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم الاقتصاد الكلي والدخل القومي والنظريات المرتبطة به.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO123",
+      "name_en": "The economics of Money and Banking and Foreign Trade",
+      "name_ar": "اقتصاديات النقود والبنوك والتجارة الخارجية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R",
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة النقود، البنوك، الأسواق المالية، والتجارة الخارجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "LAW121",
+      "name_en": "Business Law",
+      "name_ar": "قانون الأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المبادئ القانونية للشركات والأعمال التجارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT214",
+      "name_en": "Accounting for Partnerships",
+      "name_ar": "محاسبة شركات الأشخاص",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "معالجة تكوين وتعديل وتصفية شركات الأشخاص محاسبياً.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT215",
+      "name_en": "Accounting for Small- and Medium-sized Enterprises",
+      "name_ar": "محاسبة المنشآت الصغيرة والمتوسطة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "تصميم النظم المحاسبية والمعالجات للشركات الصغيرة والمتوسطة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN213",
+      "name_en": "Basics of Marketing Management",
+      "name_ar": "أساسيات الإدارة والتسويق",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "LOGISTICS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم التسويق، سلوك المستهلك، واستراتيجيات اتخاذ القرار.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN214",
+      "name_en": "Managerial Studies in Arabic",
+      "name_ar": "دراسات إدارية باللغة العربية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف الإدارة والمهارات القيادية باللغة العربية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO214",
+      "name_en": "Managerial Economics",
+      "name_ar": "الاقتصاد الإداري",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "تحليل سلوك المنشأة واتخاذ القرارات الاقتصادية والتسعير.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT213",
+      "name_en": "Descriptive Statistics",
+      "name_ar": "الإحصاء الوصفي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R",
+        "BUSINESS_MGMT": "R",
+        "ECONOMICS": "R"
+      },
+      "category": "requirement",
+      "description": "جمع البيانات، مقاييس النزعة المركزية، والتحليل الإحصائي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT226",
+      "name_en": "Accounting for Corporations",
+      "name_ar": "محاسبة الشركات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "تكوين الشركات، معالجة السندات، وتوزيع الأرباح والاندماج.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN225",
+      "name_en": "Human Resources Management",
+      "name_ar": "إدارة الموارد البشرية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "التخطيط الاستراتيجي للموارد البشرية وإدارة الأجور.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN226",
+      "name_en": "Production and Operations Management",
+      "name_ar": "إدارة الإنتاج والعمليات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "LOGISTICS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "إدارة عمليات الإنتاج، الجودة، وسلاسل الإمداد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT224",
+      "name_en": "Inferential Statistics",
+      "name_ar": "الإحصاء الاستدلالي",
+      "credits": 3.0,
+      "prerequisites": [
+        "DQT213"
+      ],
+      "programs": {
+        "ACCOUNTING": "R",
+        "BUSINESS_MGMT": "R",
+        "ECONOMICS": "R"
+      },
+      "category": "requirement",
+      "description": "نظرية الاحتمالات، اختبارات الفرضيات، وتحليل التباين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT225",
+      "name_en": "Principles of Risk and Insurance",
+      "name_ar": "مبادئ الخطر والتأمين",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "إدارة المخاطر، مفاهيم التأمين، والمبادئ القانونية للعقود.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNC222",
+      "name_en": "Entrepreneurship and Small Business",
+      "name_ar": "ريادة الأعمال والمشروعات الصغيرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات ريادة الأعمال وإعداد دراسات الجدوى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT317",
+      "name_en": "Principles of Cost Accounting",
+      "name_ar": "مبادئ محاسبة التكاليف",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الإطار المفهومي لمحاسبة التكاليف وعناصرها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT318",
+      "name_en": "Principles of Auditing and Control",
+      "name_ar": "مبادئ المراجعة والرقابة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الإطار المفهومي للمراجعة والرقابة الداخلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT319",
+      "name_en": "Accounting for Income Taxes",
+      "name_ar": "محاسبة ضرائب الدخل",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الإطار العام لضريبة الدخل وأنواعها المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO315",
+      "name_en": "Economic Studies in Arabic Language",
+      "name_en_source": "Economic Studies in Arabic Language",
+      "name_ar": "دراسات اقتصادية باللغة العربية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسات اقتصادية متقدمة باللغة العربية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO316",
+      "name_en": "Public Finance Economics",
+      "name_en_source": "Public Finance Economics",
+      "name_ar": "اقتصاديات المالية العامة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الإنفاق العام، الضرائب، والقروض العامة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3110",
+      "name_en": "Accounting Evaluation of Projects",
+      "name_ar": "التق\nييم المحاسبي للمشروعات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة دراسات الجدوى والتقييم المحاسبي للمشروعات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3111",
+      "name_en": "Social and Environmental Accounting",
+      "name_ar": "المحاسبة الاجتماعية والبيئية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "قياس والإفصاح عن الأداء الاجتماعي والبيئي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3212",
+      "name_en": "Governmental and National Accounting",
+      "name_ar": "المحاسبة الحكومية والقومية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المحاسبة الحكومية والموازنة العامة للدولة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3213",
+      "name_en": "Specialized Accounting",
+      "name_ar": "محاسبة متخصصة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المعالجات المحاسبية في القطاعات المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3214",
+      "name_en": "Accounting for Financial Institutions",
+      "name_ar": "محاسبة المنشآت المالية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأنظمة المحاسبية في البنوك وشركات التأمين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3214",
+      "name_en": "Financial Management and Finance",
+      "name_ar": "الإدارة المالية والتمويل",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم الإدارة المالية ومصادر التمويل والتحليل المالي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT326",
+      "name_en": "Statistical software for business",
+      "name_ar": "البرمجيات الإحصائية للأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات البرمجة واستخدام البرمجيات الإحصائية في التحليل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3215",
+      "name_en": "Service Institutions Accounting",
+      "name_ar": "محاسبة المنشآت الخدمية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المحاسبة في قطاعات السياحة، المستشفيات، الصيدليات، والشحن.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT3216",
+      "name_en": "International Accounting",
+      "name_ar": "المحاسبة الدولية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "معالجة تغيرات أسعار العملات الأجنبية والقوائم المالية للشركات المتعددة الجنسيات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4117",
+      "name_en": "Indirect Taxes",
+      "name_ar": "الضرائب غير المباشرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة ضريبة القيمة المضافة، الرسوم الجمركية، والفاتورة الإلكترونية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4118",
+      "name_en": "Accounting Information Systems",
+      "name_ar": "نظم المعلومات المحاسبية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم ومكونات وتصميم نظم المعلومات المحاسبية في ظل التحول الرقمي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4119",
+      "name_en": "Managerial Accounting",
+      "name_ar": "المحاسبة الإدارية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الموازنات، تقارير الأداء، وطرق اتخاذ القرارات الإدارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4120",
+      "name_en": "Advanced Cost Accounting",
+      "name_ar": "محاسبة التكاليف المتقدمة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تكاليف المقاولات، الأوامر الإنتاجية، والتكاليف المعيارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4120",
+      "name_en": "Investment Projects Management",
+      "name_ar": "إدارة المشاريع الاستثمارية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "دورة حياة المشروع ودراسات الجدوى وتقييم الأداء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4121",
+      "name_en": "Accounting for Capital Markets",
+      "name_ar": "محاسبة أسواق المال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "مقدمة لأسواق المال، التحليل المالي، ومحاسبة صناديق الاستثمار.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4122",
+      "name_en": "Auditing of Computer-based Systems",
+      "name_ar": "مراجعة النظم الإلكترونية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "هيكل الرقابة الداخلية وبرامج المراجعة الإلكترونية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4223",
+      "name_en": "Electronic Accounting",
+      "name_ar": "المحاسبة الإلكترونية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام إكسل وتطبيقات تخطيط موارد المؤسسات (ERP).",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4224",
+      "name_en": "Advanced Auditing",
+      "name_ar": "المراجعة المتقدمة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام العينات الإحصائية ومراجعة الأصول الثابتة والإيرادات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4225",
+      "name_en": "Contemporary Accounting Issues",
+      "name_ar": "مشكلات محاسبية معاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة القضايا والمشكلات المحاسبية المعاصرة المتقدمة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4224",
+      "name_en": "History of Economic Thought",
+      "name_ar": "تاريخ الفكر الاقتصادي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "تطور الفكر الاقتصادي عبر العصور المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT427",
+      "name_en": "Operations Research",
+      "name_ar": "بحوث العمليات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام نماذج بحوث العمليات لاتخاذ القرارات الإدارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4226",
+      "name_en": "Accounting Standards",
+      "name_ar": "معايير المحاسبة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة معايير المحاسبة وتطورها التاريخي والتطبيقي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT4227",
+      "name_en": "Accounting and Corporate Governance",
+      "name_ar": "المحاسبة وحوكمة الشركات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "استعراض مفاهيم وآليات حوكمة الشركات وأخلاقيات المهنة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN317",
+      "name_en": "Strategic Management",
+      "name_ar": "الإدارة الاستراتيجية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم التحليل والتخطيط وصياغة التنفيذ الاستراتيجي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN318",
+      "name_en": "Production Planning and Control",
+      "name_ar": "تخطيط وضبط الإنتاج",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "إدارة الطلب وتخطيط موارد المؤسسات وجدولة الإنتاج.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN319",
+      "name_en": "E-Management",
+      "name_ar": "الإدارة الإلكترونية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات وتطبيقات وبنى الإدارة الإلكترونية الحديثة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3110",
+      "name_en": "Managerial Applications on Computer",
+      "name_ar": "تبيقات إدارية على الحاسب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات تكنولوجيا المعلومات في مجالات الإدارة المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3211",
+      "name_en": "Production and Operations Management - Quantitative Approach",
+      "name_ar": "إدارة الإنتاج والعمليات - المدخل الكمي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "الأساليب الكمية لتخطيط وضبط الإنتاج والعمليات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3212",
+      "name_en": "Research",
+      "name_ar": "البحث",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "تعلم طرق جمع البيانات وتحليلها وإعداد التقارير البحثية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3213",
+      "name_en": "Business Ethics and Social Responsibility",
+      "name_ar": "أخلاقيات الأعمال والمسؤولية الاجتماعية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أخلاقيات العمل والحوكمة ومفاهيم المسؤولية الاجتماعية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3215",
+      "name_en": "Total Quality Management",
+      "name_ar": "إدارة الجودة الشاملة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "فهم مفاهيم وأبعاد قياس جودة الخدمة وأنظمة الجودة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3216",
+      "name_en": "Crises Management",
+      "name_ar": "إدارة الأزمات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم الأزمات ونماذج التخطيط والاستعداد لمواجهتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4117",
+      "name_en": "Management Information System",
+      "name_ar": "نظم معلومات الإدارة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة نظم المعلومات المختلفة ودعم اتخاذ القرار.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4118",
+      "name_en": "Warehouse and material management",
+      "name_ar": "إدارة المستودعات والمواد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "التخطيط والتنظيم وإدارة المخزون والمستودعات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4119",
+      "name_en": "Scientific Research in Management",
+      "name_ar": "البحث العلمي في الإدارة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "أخلاقيات وطرق البحث العلمي في مجال الإدارة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4121",
+      "name_en": "Negotiation Management",
+      "name_ar": "إدارة التفاوض",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات ومهارات التفاوض الفعال وإدارة الوقت.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4122",
+      "name_en": "Conflict Management and Work Stress",
+      "name_ar": "إدارة الصراع ضغوط العمل",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مهارات حل النزاعات التنظيمية وطرق التعامل مع ضغوط العمل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4223",
+      "name_en": "International Business Administration",
+      "name_ar": "إدارة الأعمال الدولية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "الإطار النظري والعولمة وبيئة إدارة الأعمال الدولية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4224",
+      "name_en": "Organizational Communications",
+      "name_ar": "الاتصالات التنظيمية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة مفاهيم ومهارات الاتصال الفعال في بيئة العمل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4225",
+      "name_en": "Graduation Research",
+      "name_ar": "بحث التخرج",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "بحث تخرج مع تدريب عملي في التخصص المطلوب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4226",
+      "name_en": "Decisions Making - Quantitative Approach",
+      "name_ar": "اتخاذ الدقارات - المدخل الكمي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام الأساليب الكمية والنماذج في اتخاذ القرارات الإدارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4227",
+      "name_en": "Contemporary Management Issues",
+      "name_ar": "قضايا إدارية معاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "تناول أحدث الاتجاهات والقضايا الإدارية المعاصرة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3128",
+      "name_en": "Fundamentals of Banks Organizing and Management",
+      "name_ar": "أساسيات تنظيم وإدارة البنوك",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R",
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أنواع البنوك ووظائفها وسياسات الإقراض والاستثمار.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3229",
+      "name_en": "Front Line Management",
+      "name_ar": "إدارة الخط الأمامي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "إدارة عمليات الخط الأمامي وخدمة العملاء بفعالية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3230",
+      "name_en": "The Egyptian Financial Market",
+      "name_ar": "السوق المالي المصري",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم الأسواق المالية وهيكل سوق المال المصري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3231",
+      "name_en": "Credit management",
+      "name_ar": "إدارة الائتمان",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R",
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "طبيعة الائتمان المصرفي وتحليل مخاطره وتنظيمه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4132",
+      "name_en": "Banking Risk Management",
+      "name_ar": "إدارة المخاطر المصرفية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "طبيعة المخاطر المصرفية وأساليب إدارتها والوقاية منها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4133",
+      "name_en": "Marketing of Banking services",
+      "name_ar": "تسويق الخدمات المصرفية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R",
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات ومفاهيم تسويق الخدمات المصرفية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4134",
+      "name_en": "Banking and Financial Markets Case Studies",
+      "name_ar": "دراسات حالة في البنوك والأسواق المالية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "حالات عملية في الصيرفة الإسلامية والمعاملات المالية الإلكترونية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4235",
+      "name_en": "Securities Portfolio Management",
+      "name_ar": "إدارة محافظ الأوراق المالية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة إدارة محافظ الأوراق المالية وتقييم العائد والمخاطر.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4236",
+      "name_en": "Contemporary financial transactions",
+      "name_ar": "المعاملات المالية المعاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "FIN_INVESTMENT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المعاملات المالية والمصرفية المعاصرة والإسلامية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO3110",
+      "name_en": "Economics of International Transport and Logistics",
+      "name_en_source": "Economics of International Transport and Logistics",
+      "name_ar": "اقتصاديات النقل الدولي واللوجستيات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "اقتصاديات النقل الدولي وأثره على التجارة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3137",
+      "name_en": "Customers’ Relationship Management",
+      "name_ar": "إدارة علاقات العملاء",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات تسويق العلاقات واقتصاديات الاحتفاظ بالعملاء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3138",
+      "name_en": "Logistics and supply chain management (1)",
+      "name_ar": "إدارة اللوجستيات وسلاسل الإمداد (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات الأنشطة اللوجستية وإدارة المشتريات والنقل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3239",
+      "name_en": "Logistics and supply chain management (2)",
+      "name_ar": "إدارة اللوجستيات وسلاسل الإمداد (2)",
+      "credits": 3.0,
+      "prerequisites": [
+        "MAN3138"
+      ],
+      "programs": {
+        "LOGISTICS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم متقدمة في سلاسل الإمداد وإدارة الموردين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN3240",
+      "name_en": "Information system in supply chain",
+      "name_ar": "نظم المعلومات في سلاسل الإمداد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R",
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات نظم المعلومات في العمليات اللوجستية وسلاسل الإمداد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4141",
+      "name_en": "Distribution system management",
+      "name_ar": "إدارة نظم التوزيع",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات قنوات التوزيع وإدارة الوسطاء وتقييم الأداء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4142",
+      "name_en": "Purchasing operations management",
+      "name_ar": "إدارة عمليات الشراء",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "أهداف وإجراءات وظيفة الشراء وتحديد مصادر التوريد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4143",
+      "name_en": "Transportation Management",
+      "name_en_source": "transportation companies and operations institutions",
+      "name_ar": "إدارة النقل",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "LOGISTICS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة خدمات ونظم إدارة قطاع النقل والمؤسسات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MAN4244",
+      "name_en": "Public Relations Management",
+      "name_en_source": "Public Relations Management",
+      "name_ar": "إدارة العلاقات العامة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات ومهارات إدارة العلاقات العامة في المنظمات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO317",
+      "name_en": "Mathematical Economics",
+      "name_en_source": "Mathematical Economics",
+      "name_ar": "الاقتصاد الرياضي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيق الأساليب الرياضية في التحليل الاقتصادي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO318",
+      "name_en": "Microeconomic Theory",
+      "name_en_source": "Microeconomic Theory",
+      "name_ar": "نظرية الاقتصاد الجزئي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "تحليل سلوك المستهلك والمنتج وتوازن الأسواق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO319",
+      "name_en": "Agricultural Economy",
+      "name_en_source": "Agricultural Economy",
+      "name_ar": "الاقتصاد الزراعي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الإنتاج والتسويق والتنمية الزراعية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO3211",
+      "name_en": "Macroeconomic Theory",
+      "name_en_source": "Macroeconomic Theory",
+      "name_ar": "نظرية الاقتصاد الكلي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الدخل القومي والتوظيف والدورات الاقتصادية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO3212",
+      "name_en": "Econometrics",
+      "name_en_source": "Econometrics",
+      "name_ar": "القياس الاقتصادي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "تقدير النماذج الاقتصادية باستخدام الأساليب الإحصائية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO3213",
+      "name_en": "Economic Planning and Policies",
+      "name_ar": "التخطيط والسياسات الاقتصادية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة منهجية التخطيط وأهميته الاقتصادية والسياسات المرتبطة به.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO3214",
+      "name_en": "Social Economy",
+      "name_en_alt": "Social Economy",
+      "name_ar": "الاقتصاد الاجتماعي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة رأس المال البشري وسوق العمل والمشكلات السكانية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO3215",
+      "name_en": "Knowledge Economy",
+      "name_ar": "اقتصاد المعرفة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "مفهوم وخصائص اقتصاد المعرفة ودوره في النمو الاقتصادي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4116",
+      "name_en": "Research Methods in Economics",
+      "name_ar": "طرق البحث في الاقتصاد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "منهجية البحث العلمي وطرق جمع وتحليل البيانات الاقتصادية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4117",
+      "name_en": "International Economic Relations",
+      "name_ar": "العلاقات الاقتصادية الدولية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة نظريات التخصص الدولي وميزان القابض والاتفاقيات الدولية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4118",
+      "name_en": "Comparative Economic Systems",
+      "name_ar": "الأنظمة الاقتصادية المقارنة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "تحليل ومقارنة الأنظمة الاقتصادية المختلفة والمدارس الاقتصادية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4119",
+      "name_en": "Investment & Capital Market",
+      "name_ar": "الاستثمار وسوق المال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "نظريات الاستثمار المحلي والدولي والاستثمار في سوق الأوراق المالية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4120",
+      "name_en": "Energy Economics",
+      "name_ar": "اقتصاديات الطاقة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "مصادر الطاقة وسياسات تسعيرها والتجارة الدولية في البترول.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4221",
+      "name_en": "Economic Development",
+      "name_ar": "التنمية الاقتصادية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "نظريات ونماذج التنمية الاقتصادية واستراتيجيات تمويلها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4222",
+      "name_en": "Feasibility Studies",
+      "name_ar": "دراسات الجدوى",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "الإطار العام لدراسات الجدوى التسويقية والفنية والمالية للمشروعات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4223",
+      "name_en": "Contemporary Economic Issues",
+      "name_ar": "قضايا اقتصادية معاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المشكلات الاقتصادية المعاصرة كالتضخم والبطالة وأزمات الطاقة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4225",
+      "name_en": "Economic Thought",
+      "name_ar": "الفكر الاقتصادي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تطور المدارس والنظريات الاقتصادية عبر التاريخ.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ECO4226",
+      "name_en": "Economics of tourism services",
+      "name_ar": "اقتصاديات خدمات السياحة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ECONOMICS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العرض والطلب وتنمية قطاع الخدمات السياحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACT419",
+      "name_en": "Managerial accounting",
+      "name_ar": "محاسبة إدارية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R",
+        "BUSINESS_MGMT": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام البيانات المحاسبية لاتخاذ القرارات الإدارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT318",
+      "name_en": "Advanced Information System",
+      "name_ar": "نظم المعلومات المتقدمة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة هياكل البيانات وقواعد البيانات والحوسبة السحابية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT319",
+      "name_en": "Database Management",
+      "name_ar": "إدارة قواعد البيانات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "مفاهيم قواعد البيانات وتصميمها ولغة الاستعلام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3110",
+      "name_en": "Programming Social Media for Marketing",
+      "name_ar": "برمجة وسائل التواصل الاجتماعي للتسويق",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام وتصميم أدوات وسائل التواصل الاجتماعي للتسويق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3111",
+      "name_en": "Big Data",
+      "name_ar": "البيانات الضخمة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "جمع وتحليل ومعالجة البيانات الضخمة وأطر عملها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3112",
+      "name_en": "Quantitative research methods",
+      "name_ar": "طرق البحث الكمي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "التحكم الإحصائي بالجودة وتحليل السلاسل الزمنية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3213",
+      "name_en": "Multimedia",
+      "name_ar": "الوسائط المتعددة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "مكونات الوسائط المتعددة وإنترنت الأشياء وتقنيات الواقع الافتراضي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3214",
+      "name_en": "Introduction to programming",
+      "name_ar": "مقدمة في البرمجة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "الأساسيات البرمجية والمنطق والبنى التكرارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3215",
+      "name_en": "Web design fundamentals",
+      "name_ar": "أساسيات تصميم الويب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "تعلم تقنيات وتصميم مواقع الويب وتطبيقاتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3216",
+      "name_en": "Computer Applications in Business",
+      "name_ar": "تطبيقات الحاسب في الأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام أدوات تكنولوجيا المعلومات وتطبيقاتها في الأعمال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT3217",
+      "name_en": "Software Enginerring",
+      "name_ar": "هندسة البرمجيات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "دورة حياة تطوير البرمجيات وتحليل متطلباتها واختبارها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4118",
+      "name_en": "Information retrieval (SEO)",
+      "name_ar": "استرجاع المعلومات وتحسين محركات البحث",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "مقدمة في استرجاع المعلومات ونماذج محركات البحث.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4119",
+      "name_en": "Network security",
+      "name_ar": "أمن الشبكات\n",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أمن الشبكات وأنظمة التشغيل وتقنيات التشفير.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4120",
+      "name_en": "Graduation Project 1",
+      "name_ar": "مشروع التخرج 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مشروع شامل يطبق المعارف المكتسبة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4121",
+      "name_en": "Advanced Computer Programming",
+      "name_ar": "برمجة حاسب متقدمة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الهياكل البرمجية والبرمجة كائنية التوجه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4122",
+      "name_en": "Web programming",
+      "name_ar": "برمجة الويب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "تعلم لغات وبرمجة وتطوير مواقع الويب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4223",
+      "name_en": "Artifiicial Intelligance in Business",
+      "name_ar": "الذكاء الاصطناعي في الأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات الذكاء الاصطناعي وتقنياته في قطاع الأعمال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4224",
+      "name_en": "New trends in BIS",
+      "name_ar": "اتجاهات حديثة في نظم معلومات الأعمال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "استعراض البيانات الضخمة والتنقيب والاتجاهات الحديثة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4225",
+      "name_en": "Graduation Project 2",
+      "name_ar": "مشروع التخرج 2",
+      "credits": 3.0,
+      "prerequisites": [
+        "DQT4120"
+      ],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال وتطبيق مشروع التخرج الشامل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4226",
+      "name_en": "Data Security",
+      "name_ar": "أمن البيانات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "أمن نقل البيانات وقواعد البيانات والمواقع الإلكترونية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "DQT4227",
+      "name_en": "Human computer interaction",
+      "name_ar": "التفاعل بين الإنسان والحاسب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "BUS_INFO_SYS": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة واجهات المستخدم وقضايا التفاعل البشري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ACC201",
+      "name_en": "Accounting for Small and Medium Enterprises",
+      "name_ar": "معاسبة المنشآت الصغيرة والمتوسطة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "ACCOUNTING": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المعالجات المحاسبية وأنظمة الرقابة للمنشآت الصغيرة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "1": [
+        "ACT",
+        "MAN",
+        "ECO",
+        "DQT",
+        "LAW",
+        "ACT111",
+        "MAN111",
+        "ECO111",
+        "DQT111",
+        "DQT112",
+        "UNC111",
+        "ACT226",
+        "MAN225",
+        "DQT213",
+        "UNC222",
+        "ACT122",
+        "ACT123",
+        "MAN122",
+        "ECO122",
+        "ECO123",
+        "LAW121",
+        "ACC201",
+        "MAN213",
+        "MAN214",
+        "ECO214"
+      ],
+      "2": [
+        "ACT122",
+        "ACT123",
+        "MAN122",
+        "ECO122",
+        "ECO123",
+        "LAW121",
+        "ECO315",
+        "MAN317",
+        "MAN3128",
+        "ACT317",
+        "ECO316",
+        "MAN319",
+        "MAN3110",
+        "MAN213",
+        "MAN214",
+        "ECO214",
+        "DQT213",
+        "ACT226",
+        "MAN225",
+        "MAN111",
+        "DQT224",
+        "DQT225",
+        "UNC222",
+        "ACT214",
+        "ACT215",
+        "MAN318",
+        "MAN226",
+        "ACT111",
+        "ECO3110",
+        "MAN3137",
+        "MAN3138"
+      ],
+      "3": [
+        "ACT214",
+        "ACT215",
+        "MAN213",
+        "MAN214",
+        "ECO214",
+        "DQT213",
+        "ACT317",
+        "ACT318",
+        "ACT319",
+        "ECO315",
+        "ECO316",
+        "ACT3110",
+        "ACT3111",
+        "ACT3212",
+        "ACT3213",
+        "ACT3214",
+        "MAN3214",
+        "DQT326",
+        "ACT3215",
+        "ACT3216",
+        "MAN317",
+        "MAN318",
+        "MAN3211",
+        "MAN3212",
+        "MAN3213",
+        "MAN3229",
+        "MAN3230",
+        "MAN3231",
+        "MAN3215",
+        "MAN3216",
+        "ECO3110",
+        "MAN3137",
+        "MAN3138",
+        "MAN319",
+        "MAN3110",
+        "MAN3239",
+        "MAN3240",
+        "ACT226",
+        "MAN225",
+        "MAN226",
+        "DQT224",
+        "DQT225",
+        "UNC222",
+        "MAN3128",
+        "DQT112",
+        "ECO3211",
+        "ECO3212",
+        "ECO3213",
+        "ECO3214",
+        "ECO3215",
+        "LAW121",
+        "ECO317",
+        "ECO318",
+        "ECO319"
+      ],
+      "4": [
+        "ACT226",
+        "MAN225",
+        "MAN226",
+        "DQT224",
+        "DQT225",
+        "UNC222",
+        "ACT4117",
+        "ACT4118",
+        "ACT4119",
+        "ACT4120",
+        "MAN4120",
+        "ACT4121",
+        "ACT4122",
+        "ACT4223",
+        "ACT4224",
+        "ACT4225",
+        "ECO4224",
+        "DQT427",
+        "MAN4117",
+        "MAN4118",
+        "MAN4119",
+        "MAN4223",
+        "MAN4132",
+        "MAN4133",
+        "MAN4134",
+        "MAN4121",
+        "MAN4122",
+        "MAN4235",
+        "MAN4236",
+        "MAN4225",
+        "MAN4226",
+        "MAN4227",
+        "ECO4116",
+        "ECO4117",
+        "ECO4118",
+        "ACT3212",
+        "ACT3213",
+        "ACT3214",
+        "MAN3214",
+        "ACT3215",
+        "ACT3216",
+        "ACT419",
+        "ECO4221",
+        "MAN4141",
+        "MAN4142",
+        "MAN4143",
+        "MAN4244",
+        "MAN111",
+        "ECO4119",
+        "ECO4222",
+        "ECO4223",
+        "ECO4225",
+        "ECO4226",
+        "MAN4224",
+        "ECO4120",
+        "ECO3211",
+        "ECO3212"
+      ],
+      "8": [
+        "ACT4226",
+        "ACT4227",
+        "MAN4224",
+        "MAN4225",
+        "DQT224",
+        "ECO4224",
+        "MAN4226",
+        "MAN4227",
+        "MAN4244",
+        "MAN4223",
+        "ECO4221",
+        "ECO4222",
+        "ECO4223",
+        "DQT427",
+        "ACT4223",
+        "ACT4224",
+        "ACT4225",
+        "MAN4117",
+        "MAN4118",
+        "MAN4119",
+        "MAN4120",
+        "ACT4119",
+        "MAN4121",
+        "MAN4122",
+        "DQT4223",
+        "DQT4224",
+        "DQT4225",
+        "DQT4226",
+        "DQT4227"
+      ],
+      "7": [
+        "MAN4118",
+        "MAN4141",
+        "MAN4142",
+        "MAN4143",
+        "ACT4119",
+        "MAN4121",
+        "MAN4122",
+        "ACT4117",
+        "ACT4118",
+        "ACT4120",
+        "MAN4120",
+        "MAN3213",
+        "MAN3214",
+        "MAN3215",
+        "MAN3216",
+        "DQT4118",
+        "DQT4119",
+        "DQT4120",
+        "DQT4121",
+        "DQT4122",
+        "DQT4223",
+        "DQT4224"
+      ],
+      "5": [
+        "ECO315",
+        "ECO316",
+        "ECO317",
+        "ECO318",
+        "ACT317",
+        "ECO319",
+        "ECO3110",
+        "DQT318",
+        "DQT319",
+        "MAN319",
+        "DQT3110",
+        "DQT3111",
+        "DQT3112"
+      ],
+      "6": [
+        "ECO3211",
+        "ECO3212",
+        "ECO3213",
+        "DQT326",
+        "MAN3214",
+        "ECO3214",
+        "ECO3215",
+        "DQT3213",
+        "DQT3214",
+        "DQT3215",
+        "DQT3216",
+        "DQT3217"
+      ]
+    },
+    "ACCOUNTING": {},
+    "BUSINESS_MGMT": {},
+    "FIN_INVESTMENT": {},
+    "LOGISTICS_MGMT": {},
+    "ECONOMICS": {},
+    "BUS_INFO_SYS": {}
+  },
+  "open_issues": []
+}

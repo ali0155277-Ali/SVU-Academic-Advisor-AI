@@ -1,0 +1,1720 @@
+{
+  "source": {
+    "faculty_id": "svnu_medicine",
+    "name_ar": "برنامج بكالوريوس الطب والجراحة - جامعة جنوب الوادي الأهلية",
+    "system_type": "credit_points_competency"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 346,
+      "min_cgpa": 2.0,
+      "details": "الحصول على 346 نقطة معتمدة والنجاح في جميع الوحدات الدراسية والإجبارية والاختيارية واستيفاء متطلبات التخرج."
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      },
+      {
+        "level": 2,
+        "min_passed": 5
+      },
+      {
+        "level": 3,
+        "min_passed": 18
+      }
+    ],
+    "registration": {
+      "min": 12,
+      "max": 18,
+      "summer_max": 27,
+      "under_observation_max": 12,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 95,
+        "letter": "A+",
+        "points": 5.0
+      },
+      {
+        "min_percent": 91,
+        "letter": "A",
+        "points": 4.75
+      },
+      {
+        "min_percent": 85,
+        "letter": "B+",
+        "points": 4.5
+      },
+      {
+        "min_percent": 81,
+        "letter": "B",
+        "points": 4.0
+      },
+      {
+        "min_percent": 75,
+        "letter": "C+",
+        "points": 3.5
+      },
+      {
+        "min_percent": 71,
+        "letter": "C",
+        "points": 3.0
+      },
+      {
+        "min_percent": 65,
+        "letter": "D+",
+        "points": 2.5
+      },
+      {
+        "min_percent": 61,
+        "letter": "D",
+        "points": 2.0
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 4.5,
+        "letter": "A+",
+        "label": "ممتاز مرتفع"
+      },
+      {
+        "min_cgpa": 4.0,
+        "letter": "A",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 3.5,
+        "letter": "B+",
+        "label": "جيد جداً مرتفع"
+      },
+      {
+        "min_cgpa": 3.0,
+        "letter": "B",
+        "label": "جيد جداً"
+      },
+      {
+        "min_cgpa": 2.5,
+        "letter": "C+",
+        "label": "جيد مرتفع"
+      },
+      {
+        "min_cgpa": 2.0,
+        "letter": "C",
+        "label": "جيد"
+      },
+      {
+        "min_cgpa": 1.5,
+        "letter": "D+",
+        "label": "مقبول مرتفع"
+      },
+      {
+        "min_cgpa": 1.0,
+        "letter": "D",
+        "label": "مقبول"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "راسب"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D, D+",
+      "counts": "actual grade"
+    },
+    "assessment": {
+      "continuous_percent": 50,
+      "written_percent": 15,
+      "practical_clinical_percent": 25
+    },
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 5,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    }
+  },
+  "courses": [
+    {
+      "code": "ANA-101",
+      "name_en": "Principles of Anatomy",
+      "name_ar": "مبادئ التشريح",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Anatomy"
+    },
+    {
+      "code": "HIS-101",
+      "name_en": "Principles of Histology",
+      "name_ar": "مبادئ الأنسجة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Histology"
+    },
+    {
+      "code": "PHY-101",
+      "name_en": "Principles of Physiology",
+      "name_ar": "مبادئ علم وظائف الأعضاء",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Physiology"
+    },
+    {
+      "code": "POB-101",
+      "name_en": "Principles of Biochemistry",
+      "name_ar": "مبادئ الكيمياء الحيوية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Biochemistry"
+    },
+    {
+      "code": "POG-101",
+      "name_en": "Principles of Genetics",
+      "name_ar": "مبادئ الوراثة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Genetics"
+    },
+    {
+      "code": "PRO1-101",
+      "name_en": "Professionalism-1",
+      "name_ar": "المهنية ١",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Professionalism-1"
+    },
+    {
+      "code": "POPH-102",
+      "name_en": "Principles of Pharmacology",
+      "name_ar": "مبادئ علم الأدوية",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Pharmacology"
+    },
+    {
+      "code": "POPA-102",
+      "name_en": "Principles of Pathology",
+      "name_ar": "مبادئ علم الأمراض",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Pathology"
+    },
+    {
+      "code": "POIM-102",
+      "name_en": "Principles of Immunology",
+      "name_ar": "مبادئ علم المناعة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Immunology"
+    },
+    {
+      "code": "POM-102",
+      "name_en": "Principles of Microbiology",
+      "name_ar": "مبادئ الأحياء الدقيقة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Principles of Microbiology"
+    },
+    {
+      "code": "POP-102",
+      "name_en": "Parasitology",
+      "name_ar": "علم الطفيليات",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Parasitology"
+    },
+    {
+      "code": "ECE1-102",
+      "name_en": "Early Clinical Experience-1",
+      "name_ar": "الخبرة السريرية المبكرة 1",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Early Clinical Experience-1"
+    },
+    {
+      "code": "CVS-201",
+      "name_en": "Cardiovascular system",
+      "name_ar": "الجهاز الدوري القلب الوعائي",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Cardiovascular system"
+    },
+    {
+      "code": "RES-201",
+      "name_en": "Respiratory system",
+      "name_ar": "الجهاز التنفسي",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Respiratory system"
+    },
+    {
+      "code": "GIT-201",
+      "name_en": "Gastrointestinal",
+      "name_ar": "الجهاز الهضمي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Gastrointestinal system"
+    },
+    {
+      "code": "PRO2-201",
+      "name_en": "Professionalism-2",
+      "name_ar": "المهنية-2",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Professionalism-2"
+    },
+    {
+      "code": "ECE2-201",
+      "name_en": "Early Clinical Experience-2",
+      "name_ar": "الخبرة السريرية المبكرة-2",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Early Clinical Experience-2"
+    },
+    {
+      "code": "ELE1-201",
+      "name_en": "Elective-1",
+      "name_ar": "مقرر اختياري-1",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "Elective-1"
+    },
+    {
+      "code": "SMS-202",
+      "name_en": "Skin and Musculoskeletal",
+      "name_ar": "الجلدية والجهاز الهيكلي العضلي",
+      "credits": 8.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Skin and Musculoskeletal"
+    },
+    {
+      "code": "URO-202",
+      "name_en": "Urinary System",
+      "name_ar": "الجهاز البولي",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Urinary System"
+    },
+    {
+      "code": "HEM-202",
+      "name_en": "Hematology",
+      "name_ar": "أمراض الدم",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Hematology"
+    },
+    {
+      "code": "COM-202",
+      "name_en": "Community Medicine",
+      "name_ar": "طب المجتمع",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Community Medicine"
+    },
+    {
+      "code": "ECE3-202",
+      "name_en": "Early Clinical Experience-3",
+      "name_ar": "الخبرة السريرية المبكرة-3",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Early Clinical Experience-3"
+    },
+    {
+      "code": "ELE2-202",
+      "name_en": "Elective-2",
+      "name_ar": "مقرر اختياري-2",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "Elective-2"
+    },
+    {
+      "code": "CNS-301",
+      "name_en": "Central Nervous System",
+      "name_ar": "الجهاز العصبي المركزي",
+      "credits": 10.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Central Nervous System"
+    },
+    {
+      "code": "SPS-301",
+      "name_en": "Special sense",
+      "name_ar": "الحواس الخاصة",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Special sense"
+    },
+    {
+      "code": "ERE-301",
+      "name_en": "Endocrine and reproduction",
+      "name_ar": "الغدد الصماء والتكاثر",
+      "credits": 10.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Endocrine and reproduction"
+    },
+    {
+      "code": "MRE1-301",
+      "name_en": "Medical research-1",
+      "name_ar": "البحث الطبي-1",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Medical research-1"
+    },
+    {
+      "code": "ELE3-301",
+      "name_en": "Elective-3",
+      "name_ar": "مقرر اختياري-3",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "Elective-3"
+    },
+    {
+      "code": "MED-302",
+      "name_en": "General Medicine",
+      "name_ar": "الباطنة العامة",
+      "credits": 10.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "General Medicine"
+    },
+    {
+      "code": "SUR-302",
+      "name_en": "General Surgery",
+      "name_ar": "الجراحة العامة",
+      "credits": 12.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "General Surgery"
+    },
+    {
+      "code": "FMT-302",
+      "name_en": "Forensic medicine, Toxicology and medical ethics",
+      "name_ar": "الطب الشرعي والسموم وأخلاقيات المهنة",
+      "credits": 8.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Forensic medicine, Toxicology and medical ethics"
+    },
+    {
+      "code": "MRE2-302",
+      "name_en": "Medical Research-2",
+      "name_ar": "البحث الطبي-2",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Medical Research-2"
+    },
+    {
+      "code": "ELE4-302",
+      "name_en": "Elective-4",
+      "name_ar": "مقرر اختياري-4",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "Elective-4"
+    },
+    {
+      "code": "PED1-401",
+      "name_en": "Pediatrics-1",
+      "name_ar": "طب الأطفال-1",
+      "credits": 9.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Pediatrics-1"
+    },
+    {
+      "code": "OPH-401",
+      "name_en": "Ophthalmology",
+      "name_ar": "جراحة العيون",
+      "credits": 9.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Ophthalmology"
+    },
+    {
+      "code": "SAF-401",
+      "name_en": "Patient Safety",
+      "name_ar": "سلامة المريض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Patient Safety"
+    },
+    {
+      "code": "PSY-401",
+      "name_en": "Psychiatry",
+      "name_ar": "الطب النفسي",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Psychiatry"
+    },
+    {
+      "code": "CNS-401M",
+      "name_en": "Nervous System (Module)",
+      "name_ar": "الجهاز العصبي",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Nervous System Module"
+    },
+    {
+      "code": "CNS-401S",
+      "name_en": "Nervous System (Clinical/Surgery)",
+      "name_ar": "الجهاز العصبي (إكلينيكي)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Nervous System Clinical"
+    },
+    {
+      "code": "ELE5-401",
+      "name_en": "Elective-5",
+      "name_ar": "مقرر اختياري-5",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "Elective-5"
+    },
+    {
+      "code": "HBS-402M",
+      "name_en": "Hepato-biliary disorders (Module)",
+      "name_ar": "اضطرابات الكبد والقنوات المرارية",
+      "credits": 8.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Hepato-biliary disorders Module"
+    },
+    {
+      "code": "HBS-402S",
+      "name_en": "Hepato-biliary disorders (Surgery)",
+      "name_ar": "اضطرابات الكبد والقنوات المرارية (جراحة)",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Hepato-biliary disorders Surgical"
+    },
+    {
+      "code": "GIT-402M",
+      "name_en": "Gastrointestinal disorders (Module)",
+      "name_ar": "اضطرابات الجهاز الهضمي",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Gastrointestinal disorders Module"
+    },
+    {
+      "code": "GIT-402S",
+      "name_en": "Gastrointestinal disorders (Surgery)",
+      "name_ar": "اضطرابات الجهاز الهضمي (جراحة)",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Gastrointestinal disorders Surgical"
+    },
+    {
+      "code": "FMD1-402",
+      "name_en": "Family medicine",
+      "name_ar": "طب الأسرة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Family medicine"
+    },
+    {
+      "code": "PED1-402M",
+      "name_en": "Pediatrics-2 (Module)",
+      "name_ar": "طب الأطفال-2",
+      "credits": 9.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Pediatrics-2 Module"
+    },
+    {
+      "code": "PED1-402S",
+      "name_en": "Pediatrics-2 (Clinical)",
+      "name_ar": "طب الأطفال-2 (إكلينيكي)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Pediatrics-2 Clinical"
+    },
+    {
+      "code": "ELE6-402",
+      "name_en": "Elective-6",
+      "name_ar": "مقرر اختياري-6",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "Elective-6"
+    },
+    {
+      "code": "GYN-501",
+      "name_en": "Gynecology",
+      "name_ar": "النساء والتوليد",
+      "credits": 9.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Gynecology"
+    },
+    {
+      "code": "DER-501",
+      "name_en": "Dermatology",
+      "name_ar": "الأمراض الجلدية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Dermatology"
+    },
+    {
+      "code": "ORR-501S",
+      "name_en": "Orthopedics and Rheumatology (S)",
+      "name_ar": "العظام والروماتيزم",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Orthopedics and Rheumatology"
+    },
+    {
+      "code": "ORR-501M",
+      "name_en": "Orthopedics and Rheumatology (M)",
+      "name_ar": "العظام والروماتيزم (مجلد)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Orthopedics and Rheumatology Module"
+    },
+    {
+      "code": "AIC-501",
+      "name_en": "Anesthesia and Intensive Care",
+      "name_ar": "التخدير والعناية المركزة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Anesthesia and Intensive Care"
+    },
+    {
+      "code": "URO-502S",
+      "name_en": "Urinary system (Surgical)",
+      "name_ar": "الجهاز البولي (جراحي)",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Urinary system"
+    },
+    {
+      "code": "URO-502M",
+      "name_en": "Urinary system (Medical)",
+      "name_ar": "الجهاز البولي (طبي)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Urinary system"
+    },
+    {
+      "code": "VAS-501",
+      "name_en": "Vascular surgery",
+      "name_ar": "جراحة الأوعية الدموية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Vascular surgery"
+    },
+    {
+      "code": "PLS-501",
+      "name_en": "Plastic Surgery",
+      "name_ar": "جراحة التجميل",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Plastic Surgery"
+    },
+    {
+      "code": "FAM2-501",
+      "name_en": "Family Medicine-2",
+      "name_ar": "طب الأسرة-2",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Family Medicine-2"
+    },
+    {
+      "code": "OBS-502",
+      "name_en": "Obstetrics",
+      "name_ar": "أمراض النساء والتوليد",
+      "credits": 9.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر أمراض النساء والتوليد"
+    },
+    {
+      "code": "ICO-502",
+      "name_en": "Infection Control",
+      "name_ar": "مكافحة العدوى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر مكافحة العدوى"
+    },
+    {
+      "code": "CPD-502C",
+      "name_en": "Cardiopulmonary Disorders",
+      "name_ar": "اضطرابات القلب والرئة",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Cardiopulmonary Disorders"
+    },
+    {
+      "code": "CPD-502P",
+      "name_en": "Cardiopulmonary Disorders",
+      "name_ar": "اضطرابات القلب والرئة",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Cardiopulmonary Disorders"
+    },
+    {
+      "code": "CPD-502S",
+      "name_en": "Cardiopulmonary Disorders (Surgical)",
+      "name_ar": "اضطرابات القلب والرئة (جراحي)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Cardiopulmonary Disorders"
+    },
+    {
+      "code": "RAD-502",
+      "name_en": "Radiology",
+      "name_ar": "الأشعة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر الأشعة"
+    },
+    {
+      "code": "ENT-502",
+      "name_en": "ENT",
+      "name_ar": "أنف وأذن وحنجرة",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر الأنف والأذن والحنجرة"
+    },
+    {
+      "code": "LAB-502",
+      "name_en": "Laboratory Investigations",
+      "name_ar": "الفحوصات المعملية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر الفحوصات المعملية"
+    },
+    {
+      "code": "FAM3-502",
+      "name_en": "Family Medicine -3",
+      "name_ar": "طب الأسرة - 3",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر طب الأسرة - 3"
+    },
+    {
+      "code": "ELECTIVE_1",
+      "name_en": "Medical education development",
+      "name_ar": "تطوير التعليم الطبي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_2",
+      "name_en": "Diving Medicine",
+      "name_ar": "المشاكل الصحية أثناء الغطس",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_3",
+      "name_en": "Brain Stem Management",
+      "name_ar": "العلاج بالخلايا الجذعية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_4",
+      "name_en": "Hospital Management",
+      "name_ar": "إدارة المستشفيات والمنشآت طبية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_5",
+      "name_en": "History of Medicine",
+      "name_ar": "تاريخ الطب",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_6",
+      "name_en": "Health services quality",
+      "name_ar": "جودة الخدمة الصحية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_7",
+      "name_en": "Sport Medicine",
+      "name_ar": "الطب الرياضي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_8",
+      "name_en": "Geriatric medicine",
+      "name_ar": "طب المسنين",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_9",
+      "name_en": "Communication skills",
+      "name_ar": "مهارات التواصل",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_10",
+      "name_en": "Refugee Health",
+      "name_ar": "صحة اللاجئين",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_11",
+      "name_en": "Disaster Management",
+      "name_ar": "إدارة الكوارث",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_12",
+      "name_en": "Drawing for seeing and understanding the human body.",
+      "name_ar": "الرسم لفهم رؤية جسم الإنسان",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_13",
+      "name_en": "Introduction to regional Anesthesia.",
+      "name_ar": "مقدمة في التخدير الجزئي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_14",
+      "name_en": "Medical practice and social media.",
+      "name_ar": "ممارسة الطب ومنصات التواصل الاجتماعي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_15",
+      "name_en": "Back to normal life: Self-confidence, stress and time management",
+      "name_ar": "العودة للحياة الطبيعية: اكتساب الثقة، إدارة الضغط والوقت",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_16",
+      "name_en": "Student leadership",
+      "name_ar": "القيادة الطلابية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_17",
+      "name_en": "Mind Map",
+      "name_ar": "الخريطة الذهنية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_18",
+      "name_en": "Critical Thinking",
+      "name_ar": "التفكير النقدي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_19",
+      "name_en": "Learning Styles",
+      "name_ar": "أنماط التعلم",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ELECTIVE_20",
+      "name_en": "Human Rights",
+      "name_ar": "حقوق الإنسان",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "hours_by_program": {},
+      "description": "مقرر اختيارى أكاديمي"
+    },
+    {
+      "code": "ACT_1",
+      "name_en": "Team sport I (Soccer – Handball)",
+      "name_ar": "الفريق الرياضي (كرة قدم – كرة يد)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_2",
+      "name_en": "Team sport II (Basket Ball & Volley Ball)",
+      "name_ar": "الفريق الرياضي (كرة سلة – كرة طائرة)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_3",
+      "name_en": "Life time Sports: (Swimming, squash, tennis & table tennis)",
+      "name_ar": "رياضة حياةة المود (سباحة – سكواش – تنس – تنس طاولة)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_4",
+      "name_en": "Marshall & Self-defense Sports (Boxing, taekwondo)",
+      "name_ar": "رياضة المارشا وللدفاع عن النفس (تايكوندو – ملاكمة)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_5",
+      "name_en": "Scouting and camping",
+      "name_ar": "المعسكرات وكشافة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_6",
+      "name_en": "Acting",
+      "name_ar": "التمثيل",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_7",
+      "name_en": "Music (Music, singing and Choir)",
+      "name_ar": "الموسيقى (كورال – غناء)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_8",
+      "name_en": "Science Club",
+      "name_ar": "نادي العمم",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ACT_9",
+      "name_en": "Plastic Arts: (Painting, drawing, designing and Pottery)",
+      "name_ar": "الفنون التشكيلية (الرسم – التصميم – الزخرفة)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "activity",
+      "hours_by_program": {},
+      "description": "نشاط اختياري"
+    },
+    {
+      "code": "ECE-102",
+      "name_en": "Early Clinical Experiences",
+      "name_ar": "الخبرات السريرية المبكرة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Early Clinical Experiences"
+    },
+    {
+      "code": "URO-501S",
+      "name_en": "Urinary system (Surgery)",
+      "name_ar": "الجهاز البولي (جراحة)",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Urinary system Surgical"
+    },
+    {
+      "code": "URO-501M",
+      "name_en": "Urinary system (Module)",
+      "name_ar": "الجهاز البولي (مجلد)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "Urinary system Module"
+    },
+    {
+      "code": "CPD-502",
+      "name_en": "Cardiopulmonary Disorders",
+      "name_ar": "أمراض القلب والأوعية الدموية والجهاز التنفسي",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر أمراض القلب والأوعية الدموية والجهاز التنفسي"
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "1": [
+        "ANA-101",
+        "HIS-101",
+        "PHY-101",
+        "POB-101",
+        "POG-101",
+        "PRO1-101"
+      ],
+      "2": [
+        "POPH-102",
+        "POPA-102",
+        "POIM-102",
+        "POM-102",
+        "POP-102",
+        "ECE1-102",
+        "ECE-102"
+      ],
+      "3": [
+        "CVS-201",
+        "RES-201",
+        "GIT-201",
+        "PRO2-201",
+        "ECE2-201",
+        "ELE1-201",
+        "ELECTIVE_1",
+        "ELECTIVE_2",
+        "ELECTIVE_3",
+        "ELECTIVE_4",
+        "ELECTIVE_5",
+        "ELECTIVE_6",
+        "ELECTIVE_7",
+        "ELECTIVE_8"
+      ],
+      "4": [
+        "SMS-202",
+        "URO-202",
+        "HEM-202",
+        "COM-202",
+        "ECE3-202",
+        "ELE2-202",
+        "ELECTIVE_1",
+        "ELECTIVE_2",
+        "ELECTIVE_3",
+        "ELECTIVE_4",
+        "ELECTIVE_5",
+        "ELECTIVE_6",
+        "ELECTIVE_7",
+        "ELECTIVE_8"
+      ],
+      "5": [
+        "CNS-301",
+        "SPS-301",
+        "ERE-301",
+        "MRE1-301",
+        "ELE3-301",
+        "ELECTIVE_1",
+        "ELECTIVE_2",
+        "ELECTIVE_3",
+        "ELECTIVE_4",
+        "ELECTIVE_5",
+        "ELECTIVE_6",
+        "ELECTIVE_7",
+        "ELECTIVE_8"
+      ],
+      "6": [
+        "MED-302",
+        "SUR-302",
+        "FMT-302",
+        "MRE2-302",
+        "ELE4-302",
+        "ELECTIVE_1",
+        "ELECTIVE_2",
+        "ELECTIVE_3",
+        "ELECTIVE_4",
+        "ELECTIVE_5",
+        "ELECTIVE_6",
+        "ELECTIVE_7",
+        "ELECTIVE_8"
+      ],
+      "7": [
+        "PED1-401",
+        "OPH-401",
+        "SAF-401",
+        "PSY-401",
+        "CNS-401M",
+        "CNS-401S",
+        "ELE5-401",
+        "ELECTIVE_1",
+        "ELECTIVE_2",
+        "ELECTIVE_3",
+        "ELECTIVE_4",
+        "ELECTIVE_5",
+        "ELECTIVE_6",
+        "ELECTIVE_7",
+        "ELECTIVE_8"
+      ],
+      "8": [
+        "HBS-402M",
+        "HBS-402S",
+        "GIT-402M",
+        "GIT-402S",
+        "FMD1-402",
+        "PED1-402M",
+        "PED1-402S",
+        "ELE6-402",
+        "ELECTIVE_1",
+        "ELECTIVE_2",
+        "ELECTIVE_3",
+        "ELECTIVE_4",
+        "ELECTIVE_5",
+        "ELECTIVE_6",
+        "ELECTIVE_7",
+        "ELECTIVE_8"
+      ],
+      "9": [
+        "GYN-501",
+        "DER-501",
+        "ORR-501S",
+        "ORR-501M",
+        "AIC-501",
+        "URO-502S",
+        "URO-502M",
+        "VAS-501",
+        "PLS-501",
+        "FAM2-501"
+      ],
+      "10": [
+        "OBS-502",
+        "ICO-502",
+        "CPD-502C",
+        "CPD-502P",
+        "CPD-502S",
+        "RAD-502",
+        "ENT-502",
+        "LAB-502",
+        "FAM3-502"
+      ]
+    },
+    "GENERAL": {}
+  },
+  "open_issues": []
+}

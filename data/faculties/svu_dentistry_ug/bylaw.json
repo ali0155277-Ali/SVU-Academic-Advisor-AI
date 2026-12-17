@@ -1,0 +1,691 @@
+{
+  "source": {
+    "faculty_id": "svu_dentistry_ug",
+    "name_ar": "كلية طب الفم والأسنان (مرحلة البكالوريوس B.D.S) - جامعة جنوب الوادي بقنا",
+    "system_type": "annual_years"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 144,
+      "min_cgpa": 2.0,
+      "details": "إجتياز الطالب الامتحان في كافة المواد المدرجة في الجداول الواردة في اللائحة بنجاح"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      },
+      {
+        "level": 2,
+        "min_passed": 0
+      },
+      {
+        "level": 3,
+        "min_passed": 0
+      },
+      {
+        "level": 4,
+        "min_passed": 0
+      },
+      {
+        "level": 5,
+        "min_passed": 0
+      }
+    ],
+    "registration": {
+      "min": 12,
+      "max": 18,
+      "summer_max": 9,
+      "under_observation_max": 12,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 85,
+        "letter": "A+",
+        "points": 4.0
+      },
+      {
+        "min_percent": 75,
+        "letter": "B+",
+        "points": 3.0
+      },
+      {
+        "min_percent": 65,
+        "letter": "C+",
+        "points": 2.0
+      },
+      {
+        "min_percent": 60,
+        "letter": "D",
+        "points": 1.0
+      },
+      {
+        "min_percent": 30,
+        "letter": "FX",
+        "points": 0.5
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 3.8,
+        "letter": "A+",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "ضعيف جدا"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D, D-",
+      "counts": "actual grade"
+    },
+    "assessment": {},
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 5,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    },
+    "study_system": {
+      "type": "annual_years",
+      "duration_years": 5,
+      "stages": {
+        "pre_clinical": [
+          1,
+          2,
+          3
+        ],
+        "clinical": [
+          4,
+          5
+        ]
+      },
+      "pass_min_percent": 60,
+      "written_exam_min_percent": 30,
+      "attendance_min_percent": 75,
+      "second_round_max_failed_courses": 2
+    }
+  },
+  "courses": [
+    {
+      "code": "GEN101",
+      "name_en": "General Anatomy",
+      "name_ar": "عام تشريح",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر عام تشريح للفرقة الأولى"
+    },
+    {
+      "code": "GEN102",
+      "name_en": "General Histology",
+      "name_ar": "عامة هستولوجيا",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر عامة هستولوجيا للفرقة الأولى"
+    },
+    {
+      "code": "GEN103",
+      "name_en": "General Physiology",
+      "name_ar": "عامة فسيولوجيا",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر عامة فسيولوجيا للفرقة الأولى"
+    },
+    {
+      "code": "GEN104",
+      "name_en": "Biochemistry",
+      "name_ar": "حيوية كيمياء",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر حيوية كيمياء للفرقة الأولى"
+    },
+    {
+      "code": "GEN105",
+      "name_en": "Microbiology",
+      "name_ar": "ميكروبيولوجي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر ميكروبيولوجي للفرقة الأولى"
+    },
+    {
+      "code": "GEN106",
+      "name_en": "Descriptive Anatomy",
+      "name_ar": "وصفي تشريح",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر وصفي تشريح للفرقة الأولى"
+    },
+    {
+      "code": "DEN201",
+      "name_en": "Oral Biology",
+      "name_ar": "الفم بيولوجيا والأسنان",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر بيولوجيا الفم والأسنان للفرقة الثانية"
+    },
+    {
+      "code": "DEN202",
+      "name_en": "Dental Biomaterials",
+      "name_ar": "لطب الحيوية المواد الأسنان",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر المواد الحيوية لطب الأسنان للفرقة الثانية"
+    },
+    {
+      "code": "GEN203",
+      "name_en": "General Pathology",
+      "name_ar": "عامة باثولوجيا",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر عامة باثولوجيا للفرقة الثانية"
+    },
+    {
+      "code": "MED204",
+      "name_en": "Internal Medicine, Dermatology and Venereology",
+      "name_ar": "باطنة أمراض وتناسلية وجلدية",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر أمراض باطنة وتناسلية وجلدية للفرقة الثانية"
+    },
+    {
+      "code": "PHA205",
+      "name_en": "Pharmacology",
+      "name_ar": "األقربازين",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر الأقربازين (فارماكولوجي) للفرقة الثانية"
+    },
+    {
+      "code": "SKL206",
+      "name_en": "Skills Development I",
+      "name_ar": "مهارات تنمية مقرر",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "hours_by_program": {},
+      "description": "مقرر تنمية مهارات I"
+    },
+    {
+      "code": "DEN301",
+      "name_en": "Conservative Dentistry Technology",
+      "name_ar": "التحفظي العالج تكنولوجيا لألسنان",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "مقرر تكنولوجيا العلاج التحفظي للأسنان للفرقة الثالثة"
+    },
+    {
+      "code": "PROSTHHO401",
+      "name_en": "Industrial Dental Prosthodontics",
+      "name_ar": "تكنولوجيا الاستعاضة الصناعية لطب الأسنان",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "تكنولوجيا الاستعاضة الصناعية لطب الأسنان للفرقة الرابعة"
+    },
+    {
+      "code": "PROSTHHO402",
+      "name_en": "Fixed Dental Prosthodontics",
+      "name_ar": "تكنولوجيا الاستعاضات الثابتة السنية",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "تكنولوجيا الاستعاضات الثابتة السنية للفرقة الرابعة"
+    },
+    {
+      "code": "ENT401",
+      "name_en": "ENT and General Surgery",
+      "name_ar": "جراحة عامة وأنف وأذن ورمد وحنجرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "جراحة عامة وأنف وأذن ورمد وحنجرة للفرقة الرابعة"
+    },
+    {
+      "code": "OMFR401",
+      "name_en": "Oral and Maxillofacial Radiology",
+      "name_ar": "أشعة الفم والوجه والفكين",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "أشعة الفم والوجه والفكين للفرقة الرابعة"
+    },
+    {
+      "code": "OMFP401",
+      "name_en": "Oral and Maxillofacial Pathology",
+      "name_ar": "باثولوجيا الفم والوجه والفكين والمرضي",
+      "credits": 6.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "\ncategory": "specialization",
+      "hours_by_program": {},
+      "description": "باثولوجيا الفم والوجه والفكين والمرضي للفرقة الرابعة",
+      "category": "specialization"
+    },
+    {
+      "code": "SKILLS401",
+      "name_en": "Skills Development I",
+      "name_ar": "مقرر تنمية مهارات I",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "general",
+      "hours_by_program": {},
+      "description": "مقرر تنمية مهارات I"
+    },
+    {
+      "code": "IC401",
+      "name_en": "Infection Control and Safety",
+      "name_ar": "مقرر مكافحة العدوى وسلامة المرضى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "general",
+      "hours_by_program": {},
+      "description": "مقرر مكافحة العدوى وسلامة المرضى"
+    },
+    {
+      "code": "OMED401",
+      "name_en": "Oral Medicine and Diagnosis",
+      "name_ar": "طب الفم والتشخيص",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "طب الفم والتشخيص للفرقة الرابعة"
+    },
+    {
+      "code": "PERIO401",
+      "name_en": "Periodontology",
+      "name_ar": "أمراض اللثة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "أمراض اللثة للفرقة الرابعة"
+    },
+    {
+      "code": "ORTHO401",
+      "name_en": "Orthodontics",
+      "name_ar": "تقويم الأسنان",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "تقويم الأسنان للفرقة الرابعة"
+    },
+    {
+      "code": "OMS401",
+      "name_en": "Oral and Maxillofacial Surgery",
+      "name_ar": "جراحة الفم والوجه والفكين",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "جراحة الفم والوجه والفكين للفرقة الرابعة"
+    },
+    {
+      "code": "OPER401",
+      "name_en": "Conservative Dentistry",
+      "name_ar": "العلاج التحفظي للأسباب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "العلاج التحفظي للأسباب للفرقة الرابعة"
+    },
+    {
+      "code": "ENDO401",
+      "name_en": "Endodontics",
+      "name_ar": "علاج الجذور",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "علاج الجذور للفرقة الرابعة"
+    },
+    {
+      "code": "OMED501",
+      "name_en": "Oral Medicine (5th Year)",
+      "name_ar": "طب الفم (الفرقة الخامسة)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "طب الفم للفرقة الخامسة"
+    },
+    {
+      "code": "PERIO501",
+      "name_en": "Periodontology (5th Year)",
+      "name_ar": "أمراض اللثة (الفرقة الخامسة)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "أمراض اللثة للفرقة الخامسة"
+    },
+    {
+      "code": "OMS501",
+      "name_en": "Oral and Maxillofacial Surgery (5th Year)",
+      "name_ar": "جراحة الفم والوجه والفكين (الفرقة الخامسة)",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "جراحة الفم والوجه والفكين للفرقة الخامسة"
+    },
+    {
+      "code": "PEDO501",
+      "name_en": "Paediatric Dentistry and Public Health",
+      "name_ar": "طب أسنان الأطفال والصحة العامة للفم والأسنان",
+      "credits": 4.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "طب أسنان الأطفال والصحة العامة للفم والأسنان للفرقة الخامسة"
+    },
+    {
+      "code": "OPER501",
+      "name_en": "Conservative Dentistry (5th Year)",
+      "name_ar": "العلاج التحفظي للأسباب (الفرقة الخامسة)",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "العلاج التحفظي للأسباب للفرقة الخامسة"
+    },
+    {
+      "code": "PROSTHHO501",
+      "name_en": "Industrial Dental Prosthodontics (5th Year)",
+      "name_ar": "استعاضة الأسنان الصناعية (الفرقة الخامسة)",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "استعاضة الأسنان الصناعية للفرقة الخامسة"
+    },
+    {
+      "code": "PROSTHHO502",
+      "name_en": "Fixed Dental Prosthodontics (5th Year)",
+      "name_ar": "الاستعاضات السنية المثبتة (الفرقة الخامسة)",
+      "credits": 5.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "الاستعاضات السنية المثبتة للفرقة الخامسة"
+    },
+    {
+      "code": "ENDO501",
+      "name_en": "Endodontics (5th Year)",
+      "name_ar": "علاج الجذور (الفرقة الخامسة)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "hours_by_program": {},
+      "description": "علاج الجذور للفرقة الخامسة"
+    },
+    {
+      "code": "SKILLS1",
+      "name_en": "Development of Skills I",
+      "name_ar": "تنمية مهارات I",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "general",
+      "hours_by_program": {},
+      "description": "مقرر تنمية مهارات I"
+    },
+    {
+      "code": "SKILLS2",
+      "name_en": "Development of Skills II",
+      "name_ar": "تنمية مهارات II",
+      "credits": 2.0,
+      "prerequisites": [],
+      "min_passed_hours": null,
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "general",
+      "hours_by_program": {},
+      "description": "مقرر تنمية مهارات II"
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "1": [
+        "GEN101",
+        "GEN102",
+        "GEN103",
+        "GEN104",
+        "GEN105",
+        "GEN106"
+      ],
+      "2": [
+        "DEN201",
+        "DEN202",
+        "GEN203",
+        "MED204",
+        "PHA205",
+        "SKL206"
+      ],
+      "3": [
+        "DEN301"
+      ],
+      "4": [
+        "PROSTHHO401",
+        "PROSTHHO402",
+        "ENT401",
+        "OMFR401",
+        "OMFP401",
+        "SKILLS401",
+        "IC401",
+        "OMED401",
+        "PERIO401",
+        "ORTHO401",
+        "OMS401",
+        "OPER401",
+        "ENDO401"
+      ],
+      "5": [
+        "OMED501",
+        "PERIO501",
+        "OMS501",
+        "PEDO501",
+        "OPER501",
+        "PROSTHHO501",
+        "PROSTHHO502",
+        "ENDO501"
+      ]
+    },
+    "GENERAL": {}
+  },
+  "open_issues": []
+}

@@ -1,0 +1,2150 @@
+{
+  "source": {
+    "faculty_id": "svnu_physical_therapy",
+    "name_ar": "كلية العلاج الطبيعي - جامعة جنوب الوادي الأهلية",
+    "system_type": "credit_hours"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 200,
+      "min_cgpa": 2.0,
+      "details": "إنجاز 200 ساعة معتمدة بنجاح لنيل درجة البكالوريوس في عشر فصول دراسية (5 سنوات) بالإضافة إلى سنة التدريب الإجبارية (الامتياز)."
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      },
+      {
+        "level": 2,
+        "min_passed": 40
+      },
+      {
+        "level": 3,
+        "min_passed": 80
+      },
+      {
+        "level": 4,
+        "min_passed": 120
+      },
+      {
+        "level": 5,
+        "min_passed": 160
+      }
+    ],
+    "registration": {
+      "min": 14,
+      "max": 20,
+      "summer_max": 9,
+      "under_observation_max": 14,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 95,
+        "letter": "A+",
+        "points": 4.0
+      },
+      {
+        "min_percent": 90,
+        "letter": "A",
+        "points": 3.7
+      },
+      {
+        "min_percent": 85,
+        "letter": "B+",
+        "points": 3.3
+      },
+      {
+        "min_percent": 80,
+        "letter": "B",
+        "points": 3.0
+      },
+      {
+        "min_percent": 75,
+        "letter": "C+",
+        "points": 2.7
+      },
+      {
+        "min_percent": 70,
+        "letter": "C",
+        "points": 2.4
+      },
+      {
+        "min_percent": 65,
+        "letter": "D+",
+        "points": 2.2
+      },
+      {
+        "min_percent": 60,
+        "letter": "D",
+        "points": 2.0
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 3.5,
+        "letter": "A+",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 3.0,
+        "letter": "B",
+        "label": "جيد جداً"
+      },
+      {
+        "min_cgpa": 2.5,
+        "letter": "C",
+        "label": "جيد"
+      },
+      {
+        "min_cgpa": 2.0,
+        "letter": "D",
+        "label": "مقبول"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "ضعيف"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D, D-",
+      "counts": "actual grade"
+    },
+    "assessment": {},
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 5,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    }
+  },
+  "courses": [
+    {
+      "code": "PED",
+      "name_en": "Physical Therapy for Pediatrics & Pediatric Surgery",
+      "name_ar": "العلاج الطبيعي لأطفال والأمراض وجراحتها",
+      "credits": 5.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العلاج الطبيعي لأمراض الأطفال وجراحاتهم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN",
+      "name_en": "Physical Therapy for Woman Health",
+      "name_ar": "العلاج الطبيعي لصحة المرأة",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العلاج الطبيعي لأمراض النساء والتوليد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR",
+      "name_en": "Physical Therapy for Surgery and Burn",
+      "name_ar": "العلاج الطبيعي للجراحة والحروق",
+      "credits": 7.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العلاج الطبيعي لجراحات التجميل والحروق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS1105",
+      "name_en": "Biophysics",
+      "name_ar": "Biophysics",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الفيزياء الحيوية وتطبيقاتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS1213",
+      "name_en": "Biomechanics(1)",
+      "name_ar": "Biomechanics(1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الميكانيكا الحيوية للحركة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS1214",
+      "name_en": "Hydrotherapy",
+      "name_ar": "Hydrotherapy",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "العلاج المائي وتطبيقاته.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2120",
+      "name_en": "Tests and measurements(1)",
+      "name_ar": "الاختبارات والقياسات (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات الاختبارات والقياسات الفيزيائية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2121",
+      "name_en": "Therapeutic Exercises(1)",
+      "name_ar": "تمارين علاجية (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ وطرق التمارين العلاجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2122",
+      "name_en": "Electrophysical Agents(1)",
+      "name_ar": "عوامل كهروفيزيائية (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام الوسائل الكهروفيزيائية في العلاج.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2123",
+      "name_en": "Biomechanics(2)",
+      "name_ar": "ميكانيكا الحيوية (2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة حركة الجسم والقوى المؤثرة عليه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2124",
+      "name_en": "Manual therapy",
+      "name_ar": "العلاج اليدوي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تقنيات العلاج اليدوي للجهاز الهيكلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2227",
+      "name_en": "Tests and measurements (2)",
+      "name_ar": "الاختبارات والقياسات (2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مستويات متقدمة من الاختبارات والقياسات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2228",
+      "name_en": "Therapeutic Exercises(2)",
+      "name_ar": "تمارين علاجية (2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات متقدمة للتمارين العلاجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2229",
+      "name_en": "Electrophysical Agents(2)",
+      "name_ar": "عوامل كهروفيزيائية (2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات متقدمة للوسائل الكهروفيزيائية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2230",
+      "name_en": "Biomechanics(3)",
+      "name_ar": "ميكانيكا الحيوية (3)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تحليل متقدم لحركة الإنسان.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS2231",
+      "name_en": "Exercise Physiology",
+      "name_ar": "فيسيولوجيا التمارين",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استجابة الجسم للتمارين الرياضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS4155",
+      "name_en": "Scientific Research",
+      "name_ar": "البحث العلمي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic",
+      "description": "أساسيات ومناهج البحث العلمي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS4156",
+      "name_en": "Hospital Administration",
+      "name_ar": "إدارة المستشفيات",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic",
+      "description": "مبادئ إدارة المستشفيات والمنشآت الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS4262",
+      "name_en": "Ergonomics",
+      "name_ar": "التوافق الحركي والبيئي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة التوافق بين الإنسان بيئة العمل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BAS4264",
+      "name_en": "Scientific Writing and documentation",
+      "name_ar": "الكتابة العلمية والتوثيق",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic",
+      "description": "مهارات الكتابة والتوثيق العلمي للأبحاث.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE1",
+      "name_en": "Artificial Intelligence in Physical Therapy",
+      "name_ar": "الذكاء الاصطناعي فى العلاج الطبيعى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في تطبيقات الذكاء الاصطناعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE3",
+      "name_en": "Nanotechnology and Therapy",
+      "name_ar": "التكنولوجيا الحيوية بالنانو والعلاج",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في تطبيقات النانو تكنولوجي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE8",
+      "name_en": "Traditional Chinese Medicine",
+      "name_ar": "الطب الصينى القديم",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في أساسيات الطب الصيني.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE14",
+      "name_en": "Manual Therapy Schools",
+      "name_ar": "مدارس العلاج اليدوى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استعراض مختلف مدارس وتقنيات العلاج اليدوي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE15",
+      "name_en": "Biophysics Labs",
+      "name_ar": "معامل الحيوية فى العلاج الطبيعى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التطبيقات العملية لمعامل الفيزياء الحيوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE20",
+      "name_en": "Clinical Biomechanics",
+      "name_ar": "الميكانيكا الحيوية الإكلينيكية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات الميكانيكا الحيوية في المجال الإكلينيكي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE22",
+      "name_en": "Gait Analysis",
+      "name_ar": "تحليل الحركة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وتحليل أنماط الحركة والمشي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE29",
+      "name_en": "Isokinetic Testing and Training",
+      "name_ar": "الاختبارات والتدريب بالايفوكينيتك",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تطبيقات الاختبارات والتدريب بالايفوكينيتك.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT1102",
+      "name_en": "Physiology(1)",
+      "name_ar": "Physiology(1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف أعضاء الجسم البشري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT1104",
+      "name_en": "Biochemistry(1)",
+      "name_ar": "Biochemistry(1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الكيمياء الحيوية للجسم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT1210",
+      "name_en": "Physiology(2)",
+      "name_ar": "Physiology(2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال دراسة وظائف الأعضاء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT2119",
+      "name_en": "Physiology(3)",
+      "name_ar": "علم وظائف الأعضاء (3)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف الأعضاء البشرية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3132",
+      "name_en": "Internal Medicine and geriatrics",
+      "name_ar": "الأمراض الباطنة والمسنين",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأمراض الباطنة وأمراض الشيخوخة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3133",
+      "name_en": "Physical Therapy and Rehabilitation for Internal Medicineand geriatrics",
+      "name_ar": "العلاج الطبيعي لأمراض الباطنة والمسنين",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات الباطنة والمسنين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3134",
+      "name_en": "Clinical Physical Therapy and Rehabilitation for Internal Medicine and geriatrics",
+      "name_ar": "العلاج الطبيعي الإكلينيكي للباطنة والمسنين",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إكلينيكي لباطنة المسنين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3135",
+      "name_en": "Chest and Cardiothoracic Surgery",
+      "name_ar": "جراحة الصدر والقلب",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة جراحات الصدر والقلب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3136",
+      "name_en": "Physical Therapy and Rehabilitation for Chest and Cardiothoracic Surgery",
+      "name_ar": "العلاج الطبيعي لجراحة الصدر والقلب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل مرضى جراحات الصدر والقلب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3137",
+      "name_en": "Clinical Physical Therapy and Rehabilitation for Chest and Cardiothoracic Surgery",
+      "name_ar": "العلاج الطبيعي الإكلينيكي لجراحة الصدر والقلب",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إكلينيكي لأمراض الصدر والقلب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3138",
+      "name_en": "Radiology (1)",
+      "name_ar": "الأشعة (1)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ الأشعة التشخيصية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3140",
+      "name_en": "Immunology",
+      "name_ar": "علم المناعة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجهاز المناعي وأمراضه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT3248",
+      "name_en": "Community Health",
+      "name_ar": "صحة المجتمع",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة مفاهيم وصحة المجتمع.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INT4157",
+      "name_en": "Clinical nutrition",
+      "name_ar": "التغذية العلاجية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات التغذية العلاجية للمرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE4",
+      "name_en": "Physical Therapy for Orthotics and Prosthetics",
+      "name_ar": "علاج طبيعى لطب الاطراف الصناعية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري لأطراف الصناعية والعلاج الطبيعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE5",
+      "name_en": "Physical Therapy for Vascular and Micro-Circulation",
+      "name_ar": "علاج طبيعى للوعية الدموية والدورة الدموية الدقيقة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "العلاج الطبيعي لأمراض الأوعية الدموية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE7",
+      "name_en": "Visceral Manual Therapy",
+      "name_ar": "التحريك اليدوى لالحشاء",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في العلاج اليدوي للأحشاء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE12",
+      "name_en": "First Aid",
+      "name_ar": "الإسعافات الأولية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات تقديم الإسعافات الأولية الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR1108",
+      "name_en": "Medical sociology",
+      "name_ar": "Medical sociology",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "humanities",
+      "description": "دراسة علم الاجتماع الطبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR1212",
+      "name_en": "Biochemistry(2)",
+      "name_ar": "Biochemistry(2)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال دراسة الكيمياء الحيوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR1216",
+      "name_en": "Education and learning",
+      "name_ar": "Education and learning",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "humanities",
+      "description": "أساسيات التربية والتعلم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR3244",
+      "name_en": "Surgery and burns",
+      "name_ar": "الجراحة والحروق",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجراحات العامة والحروق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR3245",
+      "name_en": "Physical therapy and rehabilitation of surgery and oncology",
+      "name_ar": "العلاج الطبيعي للجراحة والأورام",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات الجراحة والأورام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR3247",
+      "name_en": "Clinical Physical therapy and rehabilitation of surgery and burns",
+      "name_ar": "العلاج الطبيعي الإكلينيكي للجراحة والحروق",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إكلينيكي للجراحة والحروق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR4266",
+      "name_en": "Ethics and laws",
+      "name_ar": "أخلاقيات وقوانين المهنة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "humanities",
+      "description": "دراسة أخلاقيات وقوانين ممارسة مهنة العلاج الطبيعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE2",
+      "name_en": "Therapeutic Tourism",
+      "name_ar": "السياحة العلاجية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري يدرس مفاهيم السياحة العلاجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE6",
+      "name_en": "Palliative Care for Tumors",
+      "name_ar": "الرعاية الملطفة للاورام",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري للرعاية الملطفة لمرضى الأورام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE10",
+      "name_en": "Therapeutic Nutrition in Neurological Diseases",
+      "name_ar": "التغذيه العالجيه فى امراض االعصاب مقدمه",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في التغذية العلاجية للأعصاب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE17",
+      "name_en": "Healthcare Quality",
+      "name_ar": "جودة الرعاية الصحية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "معايير وتحسين جودة الرعاية الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE27",
+      "name_en": "Obesity Treatment and Rehabilitation",
+      "name_ar": "علاج وامراض وتاهيل السمنة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعامل العلاجي والتأهيلي لحالات السمنة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR3246",
+      "name_en": "Physical therapy and rehabilitation of burn and plastic surgery",
+      "name_ar": "العلاج الطبيعي للحروق وجراحة التجميل",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات الحروق والتجميل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN3241",
+      "name_en": "Obstetrics and Gynecology",
+      "name_ar": "النساء والتوليد",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أمراض النساء والتوليد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN3242",
+      "name_en": "Physical Therapy and Rehabilitation for women's health",
+      "name_ar": "العلاج الطبيعي لصحة المرأة",
+      "credits": 5.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل صحة المرأة والولادة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN3243",
+      "name_en": "Clinical Physical Therapy and rehabilitation for women's health",
+      "name_ar": "العلاج الطبيعي الإكلينيكي لصحة المرأة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إكلينيكي لصحة المرأة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE11",
+      "name_en": "Osteopathy",
+      "name_ar": "الاستيوباثى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تقنيات العلاج اليدوي والاستيوباثي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE16",
+      "name_en": "Business Administration",
+      "name_ar": "إدارة الأعمال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ إدارة الأعمال والمنشآت الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE21",
+      "name_en": "Pelvic Disorders Treatment",
+      "name_ar": "علاج اضطرابات الحوض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تقييم وعلاج مشاكل واضطرابات منطقة الحوض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN1103",
+      "name_en": "Histology (1)",
+      "name_ar": "Histology (1)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة علم الأنسجة والخلايا.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN1106",
+      "name_en": "English and medical terminology",
+      "name_ar": "English and medical terminology",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "مصطلحات طبية باللغة الإنجليزية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN1211",
+      "name_en": "Histology (2)",
+      "name_ar": "Histology (2)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال دراسة علم الأنسجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN1215",
+      "name_en": "Biology",
+      "name_ar": "Biology",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات علم الأحياء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN3139",
+      "name_en": "Pathology",
+      "name_ar": "علم الأمراض",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة التغيرات المرضية بالأنسجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNI1",
+      "name_en": "Computer",
+      "name_ar": "Computer",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "أساسيات استخدام الحاسب الآلي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNI2",
+      "name_en": "Social issues",
+      "name_ar": "القضايا الاجتماعية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university_requirement",
+      "description": "دراسة القضايا الاجتماعية وتأثيرها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4154",
+      "name_en": "Radiology(2)",
+      "name_ar": "أشعة (2)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأشعة التشخيصية المتقدمة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4258",
+      "name_en": "Orthopedic surgery",
+      "name_ar": "جراحة العظام",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العمليات الجراحية للعظام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4259",
+      "name_en": "Physical Therapy and Rehabilitation for Orthopedics",
+      "name_ar": "العلاج الطبيعي وتأهيل العظام",
+      "credits": 4.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات جراحة العظام بالعلاج الطبيعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4260",
+      "name_en": "Clinical Physical Therapy and Rehabilitation for Orthopedics",
+      "name_ar": "العلاج الطبيعي السريري لتأهيل العظام",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب السريري لتأهيل أمراض العظام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4261",
+      "name_en": "Orthotics and Prosthetics",
+      "name_ar": "الأجهزة التعويضية والجبائر",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأجهزة التعويضية والجبائر الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4265",
+      "name_en": "Differential Diagnosis (1)",
+      "name_ar": "التشخيص التفريقي (1)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات التشخيص التفريقي للحالات المرضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE13",
+      "name_en": "Spinal Deformities",
+      "name_ar": "تشوهات العمود الفقري",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تقييم وعلاج تشوهات العمود الفقري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE26",
+      "name_en": "Football Sports Medicine",
+      "name_ar": "الطب الرياضى فى كرة القدم",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "إصابات وتأهيل لاعبي كرة القدم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT1101",
+      "name_en": "Anatomy(1)",
+      "name_ar": "Anatomy(1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة علم التشريح البشري الجزء الأول.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT1209",
+      "name_en": "Anatomy(2)",
+      "name_ar": "Anatomy(2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال دراسة علم التشريح البشري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT2118",
+      "name_en": "Anatomy(3)",
+      "name_ar": "علم التشريح (3)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة متقدمة لعلم التشريح البشري.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4149",
+      "name_en": "Pharmacology",
+      "name_ar": "علم الأدوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأدوية وتأثيراتها العلاجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4150",
+      "name_en": "Traumatology",
+      "name_ar": "علم الإصابات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الإصابات وطرق التعامل معها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4151",
+      "name_en": "Physical Therapy and Rehabilitation for Traumatology",
+      "name_ar": "العلاج الطبيعي والتأهيل للإصابات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات الإصابات بالعلاج الطبيعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4152",
+      "name_en": "Clinical Physical Therapy and Rehabilitation for Traumatology & sports injuries",
+      "name_ar": "العلاج الطبيعي السريري للإصابات الرياضية",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب السريري لتأهيل الإصابات الرياضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ORT4153",
+      "name_en": "Physical Therapy and Rehabilitation for Sports Injuries",
+      "name_ar": "العلاج الطبيعي وتأهيل الإصابات الرياضية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "طرق علاج وتأهيل الإصابات الرياضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5282",
+      "name_en": "Speech Therapy",
+      "name_ar": "علاج التخاطب",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة اضطرابات النطق وعلاج التخاطب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5283",
+      "name_en": "Occupational Therapy",
+      "name_ar": "العلاج الوظيفي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ وطرق العلاج الوظيفي للأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5284",
+      "name_en": "Genetics",
+      "name_ar": "الوراثة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة علم الوراثة المرتبط بالأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5285",
+      "name_en": "Differential diagnosis (2)",
+      "name_ar": "التشخيص التفريقي (2)",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مهارات التشخيص التفريقي المتقدمة للأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED1107",
+      "name_en": "Psychology",
+      "name_ar": "Psychology",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "humanities",
+      "description": "مبادئ علم النفس العام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE25",
+      "name_en": "Pediatric Rehabilitation Schools",
+      "name_ar": "تاهيل مدارس الاطفال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مدارس وبرامج التأهيل الطبي للأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE28",
+      "name_en": "Sports Injuries",
+      "name_ar": "إصابات الملاعب",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة إصابات الملاعب وطرق تأهيلها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5275",
+      "name_en": "Pediatrics",
+      "name_ar": "طب الأطفال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أمراض الأطفال الشائعة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5276",
+      "name_en": "Physical Therapy and rehabilitation for Pediatrics",
+      "name_ar": "العلاج الطبيعي وتأهيل الأطفال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل الأطفال ذوي الاحتياجات والأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5277",
+      "name_en": "Clinical Physical Therapy and rehabilitation for Pediatrics",
+      "name_ar": "العلاج الطبيعي السريري للأطفال",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب السريري لتأهيل حالات الأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5278",
+      "name_en": "Growth and development",
+      "name_ar": "النمو والتطور",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة نمو وتطور الأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5279",
+      "name_en": "Pediatric Surgery",
+      "name_ar": "جراحة الأطفال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أساسيات جراحة الأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5280",
+      "name_en": "Physical Therapy and rehabilitation for Pediatric surgery",
+      "name_ar": "العلاج الطبيعي والتأهيل لجراحة الأطفال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "العلاج الطبيعي لحالات جراحة الأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED5281",
+      "name_en": "Clinical Physical Therapy and rehabilitation for Pediatric surgery",
+      "name_ar": "العلاج الطبيعي السريري والتأهيل لجراحة الأطفال",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب السريري للعلاج الطبيعي لجراحة الأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5172",
+      "name_en": "Clinical Physical therapy and rehabilitation For Neurosurgery",
+      "name_ar": "العلاج الطبيعي السريري لجراحة الأعصاب",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب السريري لتأهيل جراحات الجهاز العصبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5173",
+      "name_en": "Electro diagnosis",
+      "name_ar": "التشخيص الكهربي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام الفحوصات الكهربية في التشخيص.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5174",
+      "name_en": "Motor control",
+      "name_ar": "التحكم الحركي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة آليات التحكم الحركي العصبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE9",
+      "name_en": "Diagnostic Radiology",
+      "name_ar": "اشعة تشخيصية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "elective",
+      "description": "مقرر اختياري في الأشعة التشخيصية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE18",
+      "name_en": "Balance Disorders Rehabilitation",
+      "name_ar": "تأهيل اضطرابات الاتزان",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "طرق تقييم وتأهيل اضطرابات الاتزان الحركي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE19",
+      "name_en": "Neurological Differential Diagnosis",
+      "name_ar": "التشخيص المتباين للجهاز العصبي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التشخيص التفريقي لاضطرابات الجهاز العصبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE23",
+      "name_en": "Pain Management",
+      "name_ar": "علاج الألم",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "طرق ووسائل السيطرة على وعلاج الألم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELE24",
+      "name_en": "Spinal Cord Injury Rehabilitation",
+      "name_ar": "تأهيل اصابات الحبل الشوكى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "برامج تأهيل مرضى إصابات الحبل الشوكي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU1217",
+      "name_en": "Scientific thinking",
+      "name_ar": "Scientific thinking",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "تنمية مهارات التفكير العلمي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU2225",
+      "name_en": "Anatomy(4)",
+      "name_ar": "علم التشريح (4)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تشريح الجهاز العصبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU2226",
+      "name_en": "Neurophysiology",
+      "name_ar": "فيسيولوجيا الأعصاب",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف الجهاز العصبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU4263",
+      "name_en": "Biostatistics",
+      "name_ar": "إحصاء طبي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic",
+      "description": "مبادئ التحليل الإحصائي للبيانات الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5167",
+      "name_en": "Neurology and psychiatry",
+      "name_ar": "الأمراض العصبية والنفسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأمراض العصبية والنفسية التشخيصية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5168",
+      "name_en": "Neurosurgery",
+      "name_ar": "جراحة المخ والأعصاب",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العمليات الجراحية للجهاز العصبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5169",
+      "name_en": "Physical therapy and rehabilitation For Neurology",
+      "name_ar": "العلاج الطبيعي وتأهيل الأعصاب",
+      "credits": 4.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات الأمراض العصبية بالعلاج الطبيعي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5170",
+      "name_en": "Clinical Physical therapy and rehabilitation For Neurology",
+      "name_ar": "العلاج الطبيعي السريري لأمراض الأعصاب",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب السريري لتأهيل الحالات العصبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU5171",
+      "name_en": "Physical therapy and rehabilitation For Neurosurgery",
+      "name_ar": "العلاج الطبيعي وتأهيل جراحة الأعصاب",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل حالات جراحات المخ والأعصاب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT101",
+      "name_en": "Orthopedic Physical Therapy Internship",
+      "name_ar": "تدريب تخصص العظام",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إجباري لمدة شهرين في تخصص العظام.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT102",
+      "name_en": "Neurological Physical Therapy Internship",
+      "name_ar": "تدريب تخصص الأعصاب",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إجباري لمدة شهرين في تخصص الأعصاب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT103",
+      "name_en": "Pediatric Physical Therapy Internship",
+      "name_ar": "تدريب تخصص الأطفال",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إجباري لمدة شهرين في تخصص الأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT104",
+      "name_en": "Cardiopulmonary and Intensive Care Internship",
+      "name_ar": "تدريب تخصص الباطنة والقلب والرعاية المركزة",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إجباري لمدة شهرين في تخصص الباطنة والقلب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT105",
+      "name_en": "Womens Health Physical Therapy Internship",
+      "name_ar": "تدريب تخصص صحة المرأة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إجباري لمدة شهر في تخصص صحة المرأة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT106",
+      "name_en": "Surgery and Burns Physical Therapy Internship",
+      "name_ar": "تدريب تخصص جراحة وحروق",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إجباري لمدة شهر في تخصص الجراحة والحروق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PT107",
+      "name_en": "Elective Subspecialty Internship",
+      "name_ar": "تدريب تخصص دقيق (اختياري)",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب اختياري لمدة شهرين في تخصص دقيق.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU1216",
+      "name_en": "Education & Learning",
+      "name_ar": "التعليم والتعلم",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ طرق التعليم والتعلم الحديثة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR3243",
+      "name_en": "Clinical Physical Therapy Training for Women's Health",
+      "name_ar": "التدريب الإكلينيكي لعلاج الطبيعي وتأهيل صحة المرأة",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إكلينيكي لتأهيل صحة المرأة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "GYN3247",
+      "name_en": "Clinical Physical Therapy Training for Surgery and Burns",
+      "name_ar": "التدريب الإكلينيكي لعلاج الطبيعي وتأهيل الجراحة والحروق",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب إكلينيكي لجراحة الحروق والتجميل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR4156",
+      "name_en": "Hopital Administration",
+      "name_ar": "إدارة المستشفيات",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "management",
+      "description": "مبادئ إدارة المستشفيات والمنشآت الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NEU463",
+      "name_en": "Biostatiscs",
+      "name_ar": "الإحصاء الحيوي",
+      "credits": 1.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic",
+      "description": "أساسيات الإحصاء التطبيقي في المجال الطبي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ELEC",
+      "name_en": "Elective course",
+      "name_ar": "مقرر اختياري",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "مقرر دراسي اختياري للتخصص.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "5": [
+        "PT101",
+        "PT102",
+        "PT103",
+        "PT104",
+        "PT105",
+        "PT106",
+        "PT107",
+        "NEU5167",
+        "NEU5168",
+        "NEU5169",
+        "NEU5170",
+        "NEU5171",
+        "NEU5172",
+        "NEU5173",
+        "NEU5174",
+        "PED5275",
+        "PED5276",
+        "PED5277",
+        "PED5278",
+        "PED5279",
+        "PED5280",
+        "PED5281",
+        "PED5282",
+        "PED5283",
+        "PED5284",
+        "PED5285"
+      ],
+      "1": [
+        "UNI1",
+        "UNI2",
+        "ELE11",
+        "ELE12",
+        "ELE13",
+        "ELE14",
+        "ELE15",
+        "ELE16",
+        "ELE17",
+        "ELE18",
+        "ELE19",
+        "ELE20",
+        "ELE21",
+        "ELE22",
+        "ELE23",
+        "ELE24",
+        "ELE25",
+        "ELE26",
+        "ELE27",
+        "ORT1101",
+        "INT1102",
+        "GYN1103",
+        "INT1104",
+        "BAS1105",
+        "GYN1106",
+        "PED1107",
+        "SUR1108",
+        "ORT1209",
+        "INT1210",
+        "GYN1211",
+        "SUR1212",
+        "BAS1213",
+        "BAS1214",
+        "GYN1215",
+        "SUR1216",
+        "NEU1217",
+        "PED5278",
+        "PED5279",
+        "PED5280",
+        "PED5281",
+        "PED5282",
+        "PED5283",
+        "PED5284",
+        "PED5285",
+        "ELEC"
+      ],
+      "2": [
+        "ORT1209",
+        "INT1210",
+        "GYN1211",
+        "SUR1212",
+        "BAS1213",
+        "BAS1214",
+        "GYN1215",
+        "SUR1216",
+        "NEU1217",
+        "UNI2",
+        "ORT2118",
+        "INT2119",
+        "BAS2120",
+        "BAS2121",
+        "BAS2122",
+        "BAS2123",
+        "BAS2124",
+        "NEU2225",
+        "NEU2226",
+        "BAS2227",
+        "BAS2228",
+        "BAS2229",
+        "BAS2230",
+        "BAS2231"
+      ],
+      "3": [
+        "ORT2118",
+        "INT2119",
+        "BAS2120",
+        "BAS2121",
+        "BAS2122",
+        "BAS2123",
+        "BAS2124",
+        "INT3132",
+        "INT3133",
+        "INT3134",
+        "INT3135",
+        "INT3136",
+        "INT3137",
+        "INT3138",
+        "GYN3139",
+        "INT3140",
+        "GYN3241",
+        "GYN3242",
+        "GYN3243",
+        "SUR3244",
+        "SUR3245",
+        "SUR3246",
+        "SUR3247",
+        "INT3248"
+      ],
+      "4": [
+        "ORT4149",
+        "ORT4150",
+        "ORT4151",
+        "ORT4152",
+        "ORT4153",
+        "ORT4154",
+        "BAS4155",
+        "BAS4156",
+        "INT4157",
+        "ORT4258",
+        "ORT4259",
+        "ORT4260",
+        "ORT4261",
+        "BAS4262",
+        "NEU4263",
+        "BAS4264",
+        "ORT4265",
+        "SUR4266",
+        "SUR4156",
+        "NEU463"
+      ]
+    },
+    "GENERAL": {}
+  },
+  "open_issues": []
+}

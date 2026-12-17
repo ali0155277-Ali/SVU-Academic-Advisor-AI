@@ -1,0 +1,1604 @@
+{
+  "source": {
+    "faculty_id": "svnu_alsun_fr",
+    "name_ar": "كلية الألسن (برنامج اللغة الفرنسية والترجمة) - جامعة جنوب الوادي الأهلية",
+    "system_type": "credit_hours"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 144,
+      "min_cgpa": 2.0,
+      "details": "لا يحصل الطالب على درجة الليسانس إلا إذا اجتاز عدد 144 ساعة معتمدة بنجاح وبمعدل تراكمي لا يقل عن 2.0"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      }
+    ],
+    "registration": {
+      "min": 12,
+      "max": 20,
+      "summer_max": 9,
+      "under_observation_max": 12,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 90,
+        "letter": "A",
+        "points": 4.0
+      },
+      {
+        "min_percent": 80,
+        "letter": "B",
+        "points": 3.0
+      },
+      {
+        "min_percent": 70,
+        "letter": "C",
+        "points": 2.0
+      },
+      {
+        "min_percent": 60,
+        "letter": "D",
+        "points": 1.0
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 3.5,
+        "letter": "A+",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 3.0,
+        "letter": "B+",
+        "label": "جيد جداً"
+      },
+      {
+        "min_cgpa": 2.0,
+        "letter": "C+",
+        "label": "جيد"
+      },
+      {
+        "min_cgpa": 1.0,
+        "letter": "D",
+        "label": "مقبول"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "راسب"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D",
+      "counts": "actual grade"
+    },
+    "assessment": {
+      "midterm_percent": 20,
+      "coursework_percent": 20,
+      "final_percent": 60
+    },
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 4,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    }
+  },
+  "courses": [
+    {
+      "code": "UNIV101",
+      "name_en": "Social Issues",
+      "name_ar": "قضايا مجتمعية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "توعية الطالب بأبرز قضايا المجتمع ومشاكله المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNIV102",
+      "name_en": "Entrepreneurship",
+      "name_ar": "ريادة أعمال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "تنمية مفاهيم ريادة الأعمال وكيفية إنشاء المشاريع التجارية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNIV103",
+      "name_en": "Human Rights",
+      "name_ar": "حقوق انسان",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "دراسة مبادئ حقوق الإنسان والمعايير الأخلاقية والسلوكية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNIV104",
+      "name_en": "Communication Skills",
+      "name_ar": "مهارات الاتصال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "تطوير مهارات الاتصال اللفظي وغير اللفظي لنقل الأفكار بفاعلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FR101",
+      "name_en": "French Folk Art",
+      "name_ar": "فن شعبي باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "specialization",
+      "description": "دراسة مظاهر الفن الشعبي الثقافية باللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FR102",
+      "name_en": "French Theatrical Art",
+      "name_ar": "فن مسرحي باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "specialization",
+      "description": "استعراض النصوص والفنون المسرحية الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FR103",
+      "name_en": "Renaissance Art in French",
+      "name_ar": "فن عصر النهضة باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "specialization",
+      "description": "دراسة الفنون والحركة الثقافية لعصر النهضة بالفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FR104",
+      "name_en": "French Cinematic Art",
+      "name_ar": "فن سينمائي باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "E"
+      },
+      "category": "specialization",
+      "description": "تحليل الفنون والأعمال السينمائية الناطقة بالفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN111",
+      "name_en": "Introduction to Translation and its Theories",
+      "name_ar": "(مدخل إلى الترجمة ونظرياتها مع التطبيق)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة مفهوم الترجمة ونظرياتها مع تطبيقات عملية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN112",
+      "name_en": "Children's Literature",
+      "name_ar": "(أدب الطفل)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعريف بأدب الطفل ونشأته وسماته.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN113",
+      "name_en": "Phonetics 1",
+      "name_ar": "(صوتيات (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أساسيات علم الصوتيات والنطق الصحيح.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN114",
+      "name_en": "Written and Oral Comprehension",
+      "name_ar": "فهم كتابي وشقهي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التدريب على الفهم الكتابي والشفهي للمستوى الأول.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ARB115",
+      "name_en": "Arabic Language (1)",
+      "name_ar": "اللغة العربية (1)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "college",
+      "description": "دراسة قواعد ومقررات اللغة العربية الأساسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ENG116",
+      "name_en": "Second Foreign Language",
+      "name_ar": "لغة أجنبية ثانية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "college",
+      "description": "دراسة أساسيات لغة أجنبية ثانية بجانب الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN117",
+      "name_en": "Language Training",
+      "name_ar": "( تدريبات لغوية)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريبات تساعد على تكوين جملة صحيحة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN118",
+      "name_en": "Presentation and Analysis of French Text",
+      "name_ar": "(عرض وتحليل نص فرنسي)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تحليل ومناقشة النصوص الأدبية لتطوير النقد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN121",
+      "name_en": "Translation from and into French 1",
+      "name_ar": "(ترجمة من الفرنسية واليها (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "ترجمة النصوص البسيطة ومعالجة مشكلاتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN122",
+      "name_en": "Introduction to Linguistics",
+      "name_ar": "(مدخل الى علم اللغة)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعريف بعلم اللغة وفروعها ونظرياتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN123",
+      "name_en": "Introduction to French Literature",
+      "name_ar": "(مدخل الي الادب الفرنسي)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أهم التيارات والمدارس الأدبية الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN124",
+      "name_en": "Introduction to French Civilization",
+      "name_ar": "مدخل الى الحضارة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تعريف بأهم معالم ومراحل الحضارة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN125",
+      "name_en": "Written and Oral Production 1",
+      "name_ar": "انتاج كتابي وشفهي 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تنمية مهارات التعبير الكتابي والشفهي بالفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNI126",
+      "name_en": "University Requirement",
+      "name_ar": "متطلب جامعة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "مقرر عام تفرضه الجامعة على الطلاب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN127",
+      "name_en": "Medieval Language",
+      "name_ar": "لغة العصور الوسطى",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "دراسة تطور اللغة الفرنسية في العصور الوسطى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN128",
+      "name_en": "Language Training",
+      "name_ar": "تدريبات لغوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "تدريبات لغوية إضافية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN211",
+      "name_en": "Political Translation",
+      "name_ar": "ترجمة سياسية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يكسب الطلبة مهارة ترجمة النصوص السياسية والدبلوماسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN212",
+      "name_en": "French Sentence Structure",
+      "name_ar": "تراكيب الجملة الفرنسية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يدرس أنواع الجمل وبنيتها ووظيفة عناصرها الأساسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN213",
+      "name_en": "Phonetics (2)",
+      "name_ar": "صوتيات (۲)",
+      "credits": 3.0,
+      "prerequisites": [
+        "FRN113"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة متقدمة لأصوات اللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN214",
+      "name_en": "French Civilization in 17th and 18th Century",
+      "name_ar": "حضارة فرنسا في القرن ال ١٧ و ١٨",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يدرس الثقافة والحضارة الفرنسية والطبقات الاجتماعية في القرنين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN215",
+      "name_en": "Literature and Texts of 17th or 18th Century",
+      "name_ar": "أدب ونصوص القرن ال ١٧ أو ١٨ عشر",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "قراءة وتحليل نصوص أدبية من القرنين 17 أو 18.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN216",
+      "name_en": "Written and Oral Comprehension 2",
+      "name_ar": "فهم كتابي وشفهي ٢",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يطور مهارة الفهم الكتابي والشفهي من خلال نصوص متوسطة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ARB217",
+      "name_en": "Arabic Language (2)",
+      "name_ar": "اللغة العربية (٢)",
+      "credits": 2.0,
+      "prerequisites": [
+        "ARB115"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "college",
+      "description": "استكمال دراسات اللغة العربية بالكلية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ENG218",
+      "name_en": "Second Foreign Language",
+      "name_ar": "لغة أجنبية ثانية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "college",
+      "description": "استكمال دراسة اللغة الأجنبية الثانية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN219",
+      "name_en": "Essay Writing, Dictation and Error Analysis (1)",
+      "name_ar": "تعبير مقالي و إملاء وتحليل أخطاء (1)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "تدريب على كتابة المقال وقواعد الإملاء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN210",
+      "name_en": "Political Terminology and French Press Application",
+      "name_ar": "مصطلحات سياسية مع التطبيق على صحف فرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "دراسة المصطلحات السياسية عبر الصحافة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN221",
+      "name_en": "Economic Translation",
+      "name_ar": "ترجمة اقتصادية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يتضمن ترجمة النصوص المتعلقة بالأعمال والاقتصاد والتجارة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN222",
+      "name_en": "17th and 18th Century Theatre",
+      "name_ar": "مسرح القرن الـ 17 و 18 عشر",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المسرح الفرنسي في القرنين السابع عشر والثامن عشر.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN223",
+      "name_en": "Written and Oral Production 2",
+      "name_ar": "إنتاج كتابي وشفهي ٢",
+      "credits": 3.0,
+      "prerequisites": [
+        "FRN125"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مهارات الكتابة والتحدث باللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "INF224",
+      "name_en": "Computer Applications in Language",
+      "name_ar": "تبيقات الحاسب في اللغة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام الحاسوب في تطبيقات اللغة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN225",
+      "name_en": "Phonetics 2",
+      "name_ar": "صوتيات ٢",
+      "credits": 3.0,
+      "prerequisites": [
+        "FRN213"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال دراسة صوتيات اللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN226",
+      "name_en": "University Requirement",
+      "name_ar": "متطلب جامعة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "مقرر اختيار من متطلبات الجامعة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN227",
+      "name_en": "Press Translation Training",
+      "name_ar": "تدريبات على الترجمة الصحفية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريبات عملية على ترجمة النصوص الصحفية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN228",
+      "name_en": "Economic Terminology",
+      "name_ar": "مصطلحات اقتصادية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المصطلحات الاقتصادية باللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN311",
+      "name_en": "Written and Oral Comprehension 3",
+      "name_ar": "فهم كتابي وشفهي ٣",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مهارات القراءة والكتابة والحديث باللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN312",
+      "name_en": "Linguistic Structure",
+      "name_ar": "بناء لغوي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التحليل اللغوي والصرفي والدلالي لتراكيب اللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN313",
+      "name_en": "Legal Translation",
+      "name_ar": "ترجمة قانونية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "ترجمة النصوص والقضايا القانونية بدقة واحترافية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN314",
+      "name_en": "19th and 20th Century Civilization",
+      "name_ar": "حضارة القرن ال ١٩ وال ٢٠",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجانب الحضاري والسياسي والاجتماعي لفرنسا.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN315",
+      "name_en": "19th and 20th Century Literature and Texts",
+      "name_ar": "أدب ونصوص القرن ال ١٩ وال ٢٠",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة التيارات الأدبية وتحليل نصوص مختارة للقرنين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ENG316",
+      "name_en": "Second Foreign Language",
+      "name_ar": "لغة أجنبية ثانية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تنمية مهارات الفهم والتعبير باللغة الأجنبية الثانية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN317",
+      "name_en": "Legal Terminology",
+      "name_ar": "مصطلحات قانونية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "فهم وتفسير المصطلحات التشريعية والقضائية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN318",
+      "name_en": "Feminist Literature",
+      "name_ar": "الأدب النسوي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "دراسة النصوص المرتبطة بقضايا المرأة والحركات النسوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRRTRA322",
+      "name_en": "Applied Linguistics",
+      "name_ar": "علم اللغة التطبيقي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تطبيقات علم اللغة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN323",
+      "name_en": "Modern and Contemporary Theatre",
+      "name_ar": "مسرح حديث ومعاصر",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أشهر الكتاب المسرحيين وأعمالهم في المسرح الحديث والمعاصر.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN324",
+      "name_en": "Poetry Systems and Application",
+      "name_ar": "نظم الشعر مع التطبيق",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "قراءة وتحليل معمق لمجموعة مختارة من قصائد كبار الشعراء الفرنسيين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN325",
+      "name_en": "Written and Oral Production 3",
+      "name_ar": "انتاج كتابي وشفهي ٣",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تأهيل الطالب لاكتساب مهارات استخدام اللغة بفاعلية ومرونة كتابة وشَفاهة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNI326",
+      "name_en": "University Requirement",
+      "name_ar": "متطلب جامعة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "مقرر اختيار من متطلبات الجامعة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN327",
+      "name_en": "Scientific and Medical Terminology",
+      "name_ar": "مصطلحات علمية وطبية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "تدريب الطالب على ترجمة المستندات الطبية والعلمية المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN328",
+      "name_en": "Critical Readings",
+      "name_ar": "قراءات نقدية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "تنمية قدرة الطالب على فهم النصوص وتحليلها وإصدار الأحكام النقدية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN411",
+      "name_en": "Francophone Literature",
+      "name_ar": "أدب فرانكفوني",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة العالم الثقافي الفرانكفوني وأبرز اتجاهاته وأعماله الأدبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN412",
+      "name_en": "Contemporary Linguistic Theories",
+      "name_ar": "نظريات لغوية معاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أشهر النظريات اللغوية الحديثة كالبنية والتحويلية التوليدية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN413",
+      "name_en": "Modern and Contemporary Text Analysis",
+      "name_ar": "تحليل نصوص حديثة ومعاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب الطالب على أساليب عرض وتحليل النصوص الفرنسية المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN414",
+      "name_en": "Literary Translation",
+      "name_ar": "ترجمة أدبية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تعلم تقنيات وأصول ترجمة ونقل النص الأدبي بمهارة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN415",
+      "name_en": "Linguistic Exercises",
+      "name_ar": "تدريبات لغوية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تمكين الطالب من الاستخدام الصحيح للجمل والألفاظ وأزمنة الأفعال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN416",
+      "name_en": "Cultural Studies",
+      "name_ar": "دراسات ثقافية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "فهم تأثير الثقافة في المجتمع والهويات الفردية والجماعية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ENG417",
+      "name_en": "Second Foreign Language",
+      "name_ar": "لغة أجنبية ثانية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "اكتساب ألفاظ وتعبيرات جديدة للتواصل وصياغة الجمل بشكل سليم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN418",
+      "name_en": "Speech Analysis",
+      "name_ar": "تحليل الكلام",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "إعطاء وصف صريح للوحدات اللغوية من خلال بنية وسياق الخطاب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN419",
+      "name_en": "Detective Literature",
+      "name_ar": "ادب بوليسي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "التعرف على التكنيك الروائي والفني لأدب الجريمة والبوليسي الفرنسي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN421",
+      "name_en": "Modern and Contemporary Civilization",
+      "name_ar": "حضارة حديثة ومعاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعرف على الظروف المعاصرة وتطورات الحضارة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN422",
+      "name_en": "Modern and Contemporary Literature and Texts",
+      "name_ar": "أدب ونصوص حديثة ومعاصرة",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أعمال أبرز كتاب القرنين العشرين والحادي والعشرين الفرنسيين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN423",
+      "name_en": "Written and Oral Production 4",
+      "name_ar": "انتاج كتابي وشفهي ٤",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مهارات التواصل الفعال وكتابة المقالات المتقدمة باللغة الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN424",
+      "name_en": "Sociolinguistics",
+      "name_ar": "علم اللغة الاجتماعي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة علاقة اللغة بالمجتمع وتأثير العوامل الاجتماعية عليها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN425",
+      "name_en": "Graduation Project",
+      "name_ar": "مشروع التخرج",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "إعداد بحث علمي في الأدب أو اللغة أو الترجمة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN426",
+      "name_en": "Comparative Literature",
+      "name_ar": "أدب مقارن",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التقريب بين الأدب الفرنسي ومجالات المعرفة والأدب الأخرى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "UNI427",
+      "name_en": "University Requirement",
+      "name_ar": "متطلب جامعة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "college",
+      "description": "مقرر اختياري من متطلبات الجامعة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN428",
+      "name_en": "Epistolary Literature",
+      "name_ar": "أدب المراسلات",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "دراسة أدب الرسائل والمراسلات الخاصة بأبرز الأدباء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN429",
+      "name_en": "Language Skills Development",
+      "name_ar": "تنمية مهارات لغوية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "تنمية مهارات الاستماع والقراءة والتحدث والكتابة المتقدمة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN115",
+      "name_en": "Arabic Language 1",
+      "name_ar": "( اللغة العربية (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة نصوص أدبية وقواعد بناء الجملة العربية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN116",
+      "name_en": "Second Foreign Language",
+      "name_ar": "(لغة أجنبية ثانية)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تعلم القواعد الأساسية واكتساب كلمات لغة ثانية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "124FRN",
+      "name_en": "Introduction to French Civilization",
+      "name_ar": "مدخل الي الحضارة الفرنسية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يقدم نبذة شاملة عن الحضارة الفرنسية في شتى المجالات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "125FRN",
+      "name_en": "Written and Oral Production (1)",
+      "name_ar": "انتاج كتابي وشفهي (1)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يتعرف الطالب على ضوابط التعبير الكتابي والشفهي للحياة اليومية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "127FRN",
+      "name_en": "Middle Ages Language",
+      "name_ar": "لغة العصور الوسطى",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يدرس تاريخ نشأة اللغة الفرنسية وتطورها من القرون الوسطى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "128FRN",
+      "name_en": "Language Training",
+      "name_ar": "تدريبات لغوية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يتدرب الطالب على استعمال الجمل والألفاظ فهماً وتوظيفاً صحيحاً.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "213FRN",
+      "name_en": "Phonetics 2",
+      "name_ar": "صوتيات ٢",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يدرس الوحدات الصوتية للوصول إلى القراءة والنطق السليم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "215FRN",
+      "name_en": "Literature and Texts of 17th and 18th Century",
+      "name_ar": "ادب ونصوص القرن ال ۱۷ و ۱۸",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يشرح ويحلل نصوصاً مأخوذة من الأعمال الأدبية الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "217ARB",
+      "name_en": "Arabic Language 2",
+      "name_ar": "اللغة العربية ٢",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university_requirement",
+      "description": "يهدف لمعرفة أنواع الإعراب والظواهر النحوية والصرفية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "218ENG",
+      "name_en": "Second Foreign Language",
+      "name_ar": "لغة اجنبية ثانية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university_requirement",
+      "description": "يكتسب الطالب مهارات القراءة والكتابة باللغة الإنجليزية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "219FRN",
+      "name_en": "Essay Writing, Dictation and Error Analysis 1",
+      "name_ar": "تعبير مقالي وإملاء وتحليل أخطاء 1",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يعلم الطالب كيفية كتابة الجمل السليمة وتحليل الأخطاء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "M101",
+      "name_en": "Political Terminology in French Press",
+      "name_ar": "مصطلحات سياسية مع التطبيق على صحف فرنسية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يكتسب الطالب مصطلحات السياسة لتحليل المقالات والأخبار.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "222FRN",
+      "name_en": "Theater of 17th and 18th Century",
+      "name_ar": "مسرح القرن ۱۷ و ۱۸",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يتعرف الطالب على سمات مسرح القرنين السابع والثامن عشر.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "223FRN",
+      "name_en": "Written and Oral Production 2",
+      "name_ar": "انتاج كتابي وشفهي ٢",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يكتسب الطالب مهارة كتابة مقال بالفرنسية وعرضه شفهياً.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "224INF",
+      "name_en": "Computer Applications",
+      "name_ar": "تبيقات الحاسب الآلي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام الحاسب الآلي في معالجة وترجمة النصوص الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "225FRN",
+      "name_en": "Phonetics 3",
+      "name_ar": "صوتيات ٣",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة متقدمة للوحدات الصوتية والحروف المتحركة في الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "227FRN",
+      "name_en": "Press Translation Training",
+      "name_ar": "تدريبات على الترجمة الصحفية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تدريب عملي على ترجمة النصوص الصحفية الفرنسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "228FEN",
+      "name_en": "Economic Terminology",
+      "name_ar": "مصطلحات اقتصادية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "اكتساب المصطلحات الاقتصادية لترجمة النصوص المتخصصة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN321",
+      "name_en": "Media Translation",
+      "name_ar": "ترجمة إعلامية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "نقل مفاهيم النصوص الإعلامية وفق معايير الترجمة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN322",
+      "name_en": "Applied Linguistics",
+      "name_ar": "علم اللغة التطبيقي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيق النظريات اللغوية ومعالجة المشكلات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN430",
+      "name_en": "French Folk Art",
+      "name_ar": "فن شعبي باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "التعرف على الفن الشعبي الفرنسي القديم وأبرز شعرائه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN431",
+      "name_en": "French Theatrical Art",
+      "name_ar": "فن مسرحي باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "دراسة تحويل النصوص المسرحية إلى مشاهد تمثيلية وتاريخ المسرح.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN432",
+      "name_en": "French Renaissance Art",
+      "name_ar": "فن عصر النهضة باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "دراسة النهضة الفرنسية والحركة الفنية والثقافية في ذلك العصر.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "FRN433",
+      "name_en": "French Cinema Art",
+      "name_ar": "فن سينمائي باللغة الفرنسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "elective",
+      "description": "التعريف بتاريخ السينما الفرنسية ومراحل تطورها وتحليل أفلامها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "1": [
+        "UNIV101",
+        "UNIV102",
+        "UNIV103",
+        "UNIV104",
+        "FR101",
+        "FR102",
+        "FR103",
+        "FR104",
+        "FRN111",
+        "FRN112",
+        "FRN113",
+        "FRN114",
+        "ARB115",
+        "ENG116",
+        "FRN117",
+        "FRN118",
+        "FRN121",
+        "FRN122",
+        "FRN123",
+        "FRN124",
+        "FRN125",
+        "UNI126",
+        "FRN127",
+        "FRN128",
+        "124FRN",
+        "125FRN",
+        "127FRN",
+        "128FRN"
+      ],
+      "2": [
+        "FRN211",
+        "FRN212",
+        "FRN213",
+        "FRN214",
+        "FRN215",
+        "FRN216",
+        "ARB217",
+        "ENG218",
+        "FRN219",
+        "FRN210",
+        "213FRN",
+        "215FRN",
+        "217ARB",
+        "218ENG",
+        "219FRN",
+        "M101",
+        "FRN221",
+        "222FRN",
+        "223FRN"
+      ],
+      "3": [
+        "224INF",
+        "225FRN",
+        "227FRN",
+        "228FEN",
+        "FRN311",
+        "FRN312",
+        "FRN313",
+        "FRN314",
+        "FRN315",
+        "ENG316",
+        "FRN317",
+        "FRN318",
+        "FRN321",
+        "FRN322",
+        "FRN323",
+        "FRN324",
+        "FRN325",
+        "FRN327",
+        "FRN328"
+      ],
+      "4": [
+        "FRN411",
+        "FRN412",
+        "FRN413",
+        "FRN414",
+        "FRN415",
+        "FRN416",
+        "ENG417",
+        "FRN418",
+        "FRN419",
+        "FRN421",
+        "FRN422",
+        "FRN423",
+        "FRN424",
+        "FRN425",
+        "FRN426"
+      ]
+    },
+    "GENERAL": {}
+  },
+  "open_issues": []
+}

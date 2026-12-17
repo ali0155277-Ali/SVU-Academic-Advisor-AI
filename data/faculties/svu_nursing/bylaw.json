@@ -1,0 +1,1356 @@
+{
+  "source": {
+    "faculty_id": "svu_nursing",
+    "name_ar": "كلية التمريض بقنا - جامعة جنوب الوادي",
+    "system_type": "semester_years"
+  },
+  "rules": {
+    "graduation": {
+      "credit_hours": 144,
+      "min_cgpa": 2.0,
+      "details": "يُشترط لتخرج الطالب من الفرقة الرابعة حصوله على نجاح في جميع مواد الدروس بالسنوات السابقة."
+    },
+    "levels": [
+      {
+        "level": 1,
+        "min_passed": 0
+      }
+    ],
+    "registration": {
+      "min": 12,
+      "max": 18,
+      "summer_max": 9,
+      "under_observation_max": 12,
+      "under_observation_graduation_extra_courses": 1
+    },
+    "grades": [
+      {
+        "min_percent": 95,
+        "letter": "A+",
+        "points": 4.0
+      },
+      {
+        "min_percent": 85,
+        "letter": "A",
+        "points": 4.0
+      },
+      {
+        "min_percent": 75,
+        "letter": "B",
+        "points": 3.0
+      },
+      {
+        "min_percent": 65,
+        "letter": "C",
+        "points": 2.0
+      },
+      {
+        "min_percent": 60,
+        "letter": "D",
+        "points": 1.0
+      },
+      {
+        "min_percent": 0,
+        "letter": "F",
+        "points": 0.0
+      }
+    ],
+    "overall_grades": [
+      {
+        "min_cgpa": 3.8,
+        "letter": "A+",
+        "label": "ممتاز"
+      },
+      {
+        "min_cgpa": 3.0,
+        "letter": "B",
+        "label": "جيد جداً"
+      },
+      {
+        "min_cgpa": 2.0,
+        "letter": "C",
+        "label": "جيد"
+      },
+      {
+        "min_cgpa": 1.0,
+        "letter": "D",
+        "label": "مقبول"
+      },
+      {
+        "min_cgpa": 0,
+        "letter": "F",
+        "label": "ضعيف جداً"
+      }
+    ],
+    "special_grades": {
+      "W": "منسحب",
+      "IC": "غير مكتمل",
+      "IP": "مستمر"
+    },
+    "gpa_decimals": 2,
+    "repeat_after_fail_max_percent": 60,
+    "improvement_retakes": {
+      "when_cgpa_below": 2.0,
+      "max_courses": 4,
+      "eligible": "D, D-",
+      "counts": "actual grade"
+    },
+    "assessment": {},
+    "attendance": {
+      "min_percent": 75,
+      "warning_at_absence": 20,
+      "deprivation_above_absence": 25
+    },
+    "honors": {
+      "min_cgpa": 3.0,
+      "max_years": 4,
+      "no_failed_course": true
+    },
+    "calendar": {
+      "regular_semester_weeks": 15,
+      "summer_weeks": 8
+    }
+  },
+  "courses": [
+    {
+      "code": "NUR101",
+      "name_en": "Psychology",
+      "name_ar": "علم النفس",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المفاهيم النفسية والاجتماعية والبيولوجية المرتبطة بالتمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR102",
+      "name_en": "Human Behavior in Health and Disease",
+      "name_ar": "أسس السلوك الإنساني في الصحة والمرض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة نظريات السلوك البشري ومراحل النمو وعمليات الصحة النفسية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MED101",
+      "name_en": "General Medicine",
+      "name_ar": "الباطنة العامة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "توضيح الحالات المرضية الشائعة لأجهزة الجسم وطرق الوقاية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MED102",
+      "name_en": "Medical Surgical Nursing 2",
+      "name_ar": "تمريض الباطنة والجراحة (2)",
+      "credits": 3.0,
+      "prerequisites": [
+        "MED101"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة متقدمة لتمريض الباطنة والجراحة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ANAT101",
+      "name_en": "Anatomy",
+      "name_ar": "تشريح",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة تركيب أعضاء جسم الإنسان وأجهزة المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ANAT102",
+      "name_en": "Anatomy 2",
+      "name_ar": "التشريح (2)",
+      "credits": 2.0,
+      "prerequisites": [
+        "ANAT101"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "استكمال دراسة التشريح.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHYSIO1",
+      "name_en": "Physiology 1",
+      "name_ar": "الفسيولوجيا (1)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "دراسة وظائف أعضاء الجسم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHYSIO2",
+      "name_en": "Physiology 2",
+      "name_ar": "الفسيولوجيا (2)",
+      "credits": 2.0,
+      "prerequisites": [
+        "PHYSIO1"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "استكمال دراسة وظائف الأعضاء.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BIOCHEM1",
+      "name_en": "Biochemistry",
+      "name_ar": "كيمياء حيوية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "دراسة التفاعلات الكيميائية الحيوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUTR101",
+      "name_en": "Nutrition",
+      "name_ar": "تغذية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "أساسيات التغذية العلاجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MICRO101",
+      "name_en": "Microbiology",
+      "name_ar": "ميكروبيولوجي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الكائنات الدقيقة المسببة للأمراض وكيفية مقاومتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PARA101",
+      "name_en": "Parasitology",
+      "name_ar": "طفيليات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الطفيلبات المسببة للأمراض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PATH101",
+      "name_en": "Pathology",
+      "name_ar": "باثولوجي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "دراسة الأمراض وتغيرات الأنسجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHARM101",
+      "name_en": "Pharmacology",
+      "name_ar": "فارماكولوجي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "basic_science",
+      "description": "دراسة الأدوية وتأثيراتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR103",
+      "name_en": "Adult Nursing (Critical Care)",
+      "name_ar": "تمريض باطني جراحي (حرج)",
+      "credits": 3.0,
+      "prerequisites": [
+        "NUR102"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية الحالات الحرجة والطارئة للبالغين.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR104",
+      "name_en": "Health Assessment",
+      "name_ar": "التقييم الصحي",
+      "credits": 3.0,
+      "prerequisites": [
+        "NUR101"
+      ],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مهارات تقييم الحالة الصحية للمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR105",
+      "name_en": "Pediatric Nursing",
+      "name_ar": "تمريض الأطفال",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية الأطفال الصحيحة وتطور نموهم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR106",
+      "name_en": "Maternity and Gynecological Nursing",
+      "name_ar": "تمريض النساء والتوليد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية صحة الأم والطفل وأمراض النساء والتوليد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR107",
+      "name_en": "Community Health Nursing",
+      "name_ar": "تمريض المجتمع",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "الرعاية الصحية والوقائية للمجتمع والبيئة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR108",
+      "name_en": "Mental Health and Psychiatric Nursing",
+      "name_ar": "تمريض الصحة النفسية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية الصحة النفسية والعصبية للمرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR109",
+      "name_en": "Nursing Administration",
+      "name_ar": "إدارة التمريض",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مبادئ الإدارة والقيادة في خدمات التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR110",
+      "name_en": "Emergency Nursing",
+      "name_ar": "تمريض الطوارئ",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعامل مع الحالات الطارئة والحرجة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR111",
+      "name_en": "Gerontological Nursing",
+      "name_ar": "تمريض المسنين",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية صحة المسنين واحتياجاتهم الخاصة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR112",
+      "name_en": "Nursing Education and Informatics",
+      "name_ar": "تعليم وتكنولوجيا المعلومات في التمريض",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات التعليم الصحي ونظم المعلومات التمريضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHYSIO101",
+      "name_en": "Physiology",
+      "name_ar": "فسيولوجي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف أعضاء جسم الإنسان الحيوية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ENG101",
+      "name_en": "English Language",
+      "name_ar": "لغة إنجليزية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "تطوير مارات اللغة الإنجليزية للطلاب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BEH101",
+      "name_en": "Fundamentals of Human Behavior",
+      "name_ar": "أسس السلوك الإنساني",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "humanities",
+      "description": "فهم السلوك البشري والعوامل المؤثرة فيه.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SOC101",
+      "name_en": "Sociology",
+      "name_ar": "علم الاجتماع",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "humanities",
+      "description": "دراسة أساسيات علم الاجتماع وعلاقته بالصحة والمرض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "BIOCHEM101",
+      "name_en": "Biochemistry and Nutrition",
+      "name_ar": "كيمياء حيوية وتغذية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة التفاعلات الكيميائية الحيوية وأسس التغذية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR201",
+      "name_en": "Developmental Psychology through the Lifespan",
+      "name_en_ar": "علم النفس النمو والتطور في مراحل الحياة",
+      "name_ar": "علم النفس النمو والتطور في مراحل الحياة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة مراحل النمو الإنساني بمختلف أبعادها لتقديم رعاية تمريضية عالية الجودة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR202",
+      "name_en": "Pediatric Medicine and Surgery",
+      "name_ar": "طب وجراحة الأطفال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعرف على أمراض الأطفال الشائعة وطرق العلاج والرعاية التمريضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR203",
+      "name_en": "Critical Care and Emergency Nursing",
+      "name_ar": "تمريض العناية الحرجة والطوارئ",
+      "credits": 5.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مهارات رعاية الحالات الحرجة واتخاذ القرار التمليلي المناسب.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR204",
+      "name_en": "Medical Diseases",
+      "name_ar": "أمراض باطنية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الأمراض الباطنية المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR205",
+      "name_en": "Surgical Diseases",
+      "name_ar": "جراحية عامة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجراحات العامة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR206",
+      "name_en": "Pharmacology",
+      "name_ar": "فارماكولوجي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة علم الأدوية وتأثيراتها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR207",
+      "name_en": "English Language",
+      "name_ar": "لغة إنجليزية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "دراسة اللغة الإنجليزية الطبية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR208",
+      "name_en": "Medical Surgical Nursing II",
+      "name_ar": "تمريض باطني جراحي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استكمال دراسة تمريض باطني جراحي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR209",
+      "name_en": "Emergency Nursing",
+      "name_ar": "تمريض الطوارئ والحالات الحرجة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة رعاية حالات الطوارئ.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR210",
+      "name_en": "Applied Nursing",
+      "name_ar": "أدائية تطبيقية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيقات عملية للتمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR211",
+      "name_en": "Emergency Medicine",
+      "name_ar": "طب الطوارئ",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة طب الطوارئ.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR212",
+      "name_en": "Therapeutic Nutrition",
+      "name_ar": "تغذية علاجية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة أسس التغذية العلاجية للمرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR301",
+      "name_en": "Nursing Informatics",
+      "name_ar": "المعلوماتية في التمريض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام تقنيات المعلومات لتحسين الرعاية الصحية والتمريضية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR302",
+      "name_en": "Pediatric Surgery Nursing",
+      "name_ar": "تمريض جراحة أطفال",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية الأطفال الخاضعين للعمليات الجراحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR303",
+      "name_en": "Growth and Development",
+      "name_ar": "النمو والتطور في الطفولة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مراحل النمو والتطور الطبيعي للأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR304",
+      "name_en": "Teaching Strategies",
+      "name_ar": "طرق تدريس",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استراتيجيات التعليم والتعلم في التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR305",
+      "name_en": "Nursing Informatics",
+      "name_ar": "المعلوماتية في التمريض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "استخدام التقنية والمعلومات في مهنة التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR306",
+      "name_en": "English Language",
+      "name_ar": "لغة إنجليزية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "general",
+      "description": "تطوير مهارات اللغة الإنجليزية المتخصصة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR307",
+      "name_en": "Obstetric and Gynecological Nursing",
+      "name_ar": "تمريض النساء والتوليد",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية صحة المرأة أثناء الحمل والولادة والأمراض النسائية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR308",
+      "name_en": "Obstetric and Gynecological Medicine",
+      "name_ar": "طب أمراض النساء والتوليد",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "المفاهيم الطبية لأمراض النساء والتوليد.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR309",
+      "name_en": "Principles of Nursing Administration",
+      "name_ar": "مبادئ إدارة التمريض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "الأسس الإدارية والقيادية في خدمات التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR310",
+      "name_en": "Health Education Strategies",
+      "name_ar": "استراتيجيات التثقيف الصحي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "طرق تعزيز الصحة وتثقيف المرضى والمجتمع.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR401",
+      "name_en": "Psychiatric Nursing",
+      "name_ar": "تمريض أمراض نفسية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الاضطرابات النفسية والسلوكية وكيفية التعامل معها.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR402",
+      "name_en": "Geriatric Nursing",
+      "name_ar": "تمريض المسنين",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تقديم الرعاية الصحية للمسنين والتعرف على أمراضهم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR403",
+      "name_en": "Gerontological Nursing",
+      "name_ar": "تمريض المسنين",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تقديم الرعاية التمريضية الشاملة لكبار السن والمرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MED401",
+      "name_en": "Medical Jurisprudence",
+      "name_ar": "طب شرعي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجوانب القانونية والطبية للممارسة المهنية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "STAT401",
+      "name_en": "Biostatistics",
+      "name_ar": "حيوص حِصاء (إحصاء حيوى)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "أساسيات جمع وتحليل البيانات الطبية والإحصائية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PROF401",
+      "name_en": "Professional Ethics",
+      "name_ar": "آداب المهنة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "الأخلاقيات والقواعد المنظمة لمهنة التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "COMM401",
+      "name_en": "Communication Skills",
+      "name_ar": "مهارات التواصل والعلاقات الإنسانية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مهارات الاتصال الفعال بين الفريق الصحي والمرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHY201",
+      "name_en": "Physiology",
+      "name_ar": "علم وظائف الأعضاء (الفسيولوجي 1، 2)",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة وظائف الأعضاء والوظائف الطبيعية لجسم الإنسان.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ANA201",
+      "name_en": "Anatomy",
+      "name_ar": "التشريح (1، 2)",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "إكساب المعارف والمهارات عن علم تشريح أجهزة وأجزاء جسم الإنسان.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EPI401",
+      "name_en": "Epidemiology",
+      "name_ar": "وبائيات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "يقدم علم الوبائيات العامة وأمراض المعدية وغير المعدية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PAT402",
+      "name_en": "Pathology",
+      "name_ar": "الباثولوجي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة علم الأمراض وتغيراتها الباثولوجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "ENG102",
+      "name_en": "English Language",
+      "name_ar": "اللغة الإنجليزية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "university",
+      "description": "تطوير المصطلحات الطبية والمهارات اللغوية للتمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "STA201",
+      "name_en": "Biostatistics",
+      "name_ar": "إحصاء حيوي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "science",
+      "description": "استخدام الطرق الإحصائية في الدراسات والخدمات الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR101",
+      "name_en": "General Surgery",
+      "name_ar": "جراحة عامة",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الجراحات الأساسية لأجهزة الجسم وكيفية الرعاية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "MIC101",
+      "name_en": "Microbiology",
+      "name_ar": "ميكروبيولوجي",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "science",
+      "description": "دراسة البكتيريا والفيروسات وطرق الوقاية ومكافحة العدوى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PAR101",
+      "name_en": "Parasitology",
+      "name_ar": "علم الطفيليات",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة الطفيليات المسببة للأمراض المعدية ووسائل الوقاية والعلاج.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "SUR201",
+      "name_en": "Critical Care & Surgical Nursing",
+      "name_ar": "تمريض جراحة خاصة",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تقديم الرعاية التمريضية للحالات الجراحية الخاصة والمعقدة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUT201",
+      "name_en": "Therapeutic Nutrition",
+      "name_ar": "التغذية العلاجية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تعليم أسس التغذية العلاجية لمساعدة المرضى وفق حالتهم الصحية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUT102",
+      "name_en": "Biochemistry & Nutrition",
+      "name_ar": "كيمياء حيوية وتغذية",
+      "credits": 3.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المواد الكيميائية بالجسم والاحتياجات الغذائية المتوازنة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHA201",
+      "name_en": "Pharmacology",
+      "name_ar": "علم العقاقير",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تزويد الطلاب بمعرفة مجموعات الأدوية وتأثيراتها الفارماكولوجية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PHA202",
+      "name_en": "Applied Pharmacology",
+      "name_ar": "علم الأدوية التطبيقي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطبيق المعارف الدوائية والمهارات السريرية لرعاية المرضى.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "PED301",
+      "name_en": "Pediatric Nursing",
+      "name_ar": "تمريض الأطفال",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "إكساب الطلاب المبادئ والمفاهيم العلمية لتقديم الرعاية للأطفال.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "OBG301",
+      "name_en": "Obstetric & Gynecological Nursing",
+      "name_ar": "تمريض النساء والتوليد",
+      "credits": 6.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تغطية جوانب الحمل والولادة ورعاية الأم حديثي الولادة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "OBG302",
+      "name_en": "Obstetrics & Gynecology",
+      "name_ar": "طب النساء والتوليد",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "دراسة المفاهيم الفسيولوجية لأمراض النساء والتوليد ومراحل الحمل.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EDU301",
+      "name_en": "Education & Health Education Strategies",
+      "name_ar": "استراتيجيات التعليم والتثقيف الصحي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "تطوير مهارات استراتيجيات التعليم والتثقيف الصحي.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR404",
+      "name_en": "Psychiatric and Mental Health Nursing",
+      "name_ar": "تمريض نفسي وصحة نفسية",
+      "credits": 7.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "رعاية المرضى الذين يعانون من اضطرابات نفسية وسلوكية.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "NUR405",
+      "name_en": "Nursing Administration",
+      "name_ar": "إدارة التمريض",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "اكساب الطالب المفاهيم والمبادئ الأساسية لإدارة التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "HUM101",
+      "name_en": "Human Rights",
+      "name_ar": "حقوق الإنسان",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "التعريف بمبادئ حقوق الإنسان وأهميتها على مختلف المستويات.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "EDU401",
+      "name_en": "Teaching Methods",
+      "name_ar": "طرق تدريس",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "إكساب الطلاب المفاهيم والمهارات الأساسية للتعليم والتعلم.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "COM401",
+      "name_en": "Communication and Human Relations Skills",
+      "name_ar": "مهارات التواصل والعلاقات الإنسانية",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "مهارات الاتصال الأساسية وكيفية التعامل مع السلوكيات المختلفة.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    },
+    {
+      "code": "CS101",
+      "name_en": "Computer Science",
+      "name_ar": "الحاسب الآلي",
+      "credits": 2.0,
+      "prerequisites": [],
+      "programs": {
+        "GENERAL": "R"
+      },
+      "category": "specialization",
+      "description": "فهم جهاز الكمبيوتر ووظائفه وأهمية استخدامه في التمريض.",
+      "min_passed_hours": null,
+      "hours_by_program": {}
+    }
+  ],
+  "suggested_plan": {
+    "common": {
+      "1": [
+        "NUR101",
+        "ANAT101",
+        "PHYSIO1",
+        "BIOCHEM1",
+        "NUTR101",
+        "PHYSIO101",
+        "ENG101",
+        "BEH101",
+        "SOC101",
+        "BIOCHEM101",
+        "PHY201",
+        "ANA201",
+        "NUT102",
+        "NUR102",
+        "HUM101",
+        "CS101"
+      ],
+      "2": [
+        "NUR102",
+        "ANAT101",
+        "PHYSIO101",
+        "PARA101",
+        "MICRO101",
+        "NUR201",
+        "NUR202",
+        "NUR203",
+        "NUR204",
+        "NUR205",
+        "NUR206",
+        "NUR207",
+        "NUR208",
+        "NUR209",
+        "NUR210",
+        "NUR211",
+        "NUR212",
+        "EPI401",
+        "PAT402",
+        "PAR101",
+        "SUR201",
+        "NUT201",
+        "PHA201",
+        "PHA202"
+      ],
+      "3": [
+        "NUR301",
+        "NUR302",
+        "NUR303",
+        "NUR304",
+        "NUR305",
+        "NUR306",
+        "NUR307",
+        "NUR308",
+        "NUR309",
+        "NUR310",
+        "PED301",
+        "OBG301",
+        "OBG302",
+        "EDU301",
+        "NUR201",
+        "NUR202"
+      ],
+      "4": [
+        "NUR401",
+        "NUR402",
+        "NUR403",
+        "MED401",
+        "STAT401",
+        "PROF401",
+        "COMM401",
+        "NUR404",
+        "NUR405",
+        "EDU401",
+        "COM401"
+      ]
+    },
+    "GENERAL": {}
+  },
+  "open_issues": []
+}
